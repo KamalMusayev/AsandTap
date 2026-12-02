@@ -201,7 +201,7 @@ describe("login screen", () => {
   it("demo mode (only when the backend announces it): role cards, no password field, backend creates the session", async () => {
     const calls = mockFetch(backend((u, init, st) => {
       if (u.endsWith("/api/auth/demo")) return json({ enabled: true, accounts: [{ role: "admin", label: "Administrator" }, { role: "manager", label: "Menecer" }, { role: "production", label: "İstehsalat əməkdaşı" }, { role: "sales", label: "Satış əməkdaşı" }] });
-      if (u.endsWith("/api/auth/demo-login")) { const role = JSON.parse(String(init?.body)).role; st!.user = role === "sales" ? "sales1" : "mgr"; return json({ user: { id: 1, username: st!.user, display_name: role, role }, csrf_token: "csrf-x" }); }
+      if (u.endsWith("/api/auth/demo-login")) { const role = JSON.parse(String(init?.body)).username; if (!["admin","manager","production","sales"].includes(role)) return json({ detail: { code: "demo_unknown_user", message: "Belə demo istifadəçi yoxdur." } }, 404); st!.user = role === "sales" ? "sales1" : "mgr"; return json({ user: { id: 1, username: st!.user, display_name: role, role }, csrf_token: "csrf-x" }); }
       return undefined;
     }));
     renderApp(<Login />);
@@ -210,21 +210,29 @@ describe("login screen", () => {
     expect(screen.queryByTestId("login-pass")).toBeNull();
     expect(document.body.innerHTML).not.toMatch(/Str0ngPassw0rd|password":/);
     await act(async () => { fireEvent.click(screen.getByTestId("demo-role-sales")); });
+    expect((screen.getByTestId("demo-username") as HTMLInputElement).value).toBe("sales");   // suggestion fills the input
+    await act(async () => { fireEvent.click(screen.getByTestId("demo-submit")); });
     await waitFor(() => expect(ctx.user?.role).toBe("sales"));
     const body = JSON.parse(String(calls.find((c) => c.url.endsWith("/api/auth/demo-login"))!.init!.body));
-    expect(body).toEqual({ role: "sales" });                                                    // only a role name is sent - never a credential
+    expect(body).toEqual({ username: "sales" });                                                    // only a role name is sent - never a credential
   });
   it("demo mode off (default): normal username/password form, no role cards", async () => {
     mockFetch(backend()); renderApp(<Login />);
     await waitFor(() => expect(screen.getByTestId("login-form")).toBeInTheDocument());
     expect(screen.queryByTestId("demo-login")).toBeNull();
   });
-  it("demo mode keeps the real login reachable", async () => {
-    mockFetch(backend((u) => (u.endsWith("/api/auth/demo") ? json({ enabled: true, accounts: [{ role: "admin", label: "Administrator" }] }) : undefined)));
+  it("demo mode: typed unsupported username shows a clear error and no session", async () => {
+    mockFetch(backend((u, init) => {
+      if (u.endsWith("/api/auth/demo")) return json({ enabled: true, accounts: [{ role: "admin", label: "Administrator" }] });
+      if (u.endsWith("/api/auth/demo-login")) return json({ detail: { code: "demo_unknown_user", message: "Belə demo istifadəçi yoxdur." } }, 404);
+      return undefined;
+    }));
     renderApp(<Login />);
     await screen.findByTestId("demo-login");
-    fireEvent.click(screen.getByTestId("manual-login-link"));
-    expect(screen.getByTestId("login-form")).toBeInTheDocument();
+    fireEvent.change(screen.getByTestId("demo-username"), { target: { value: "root" } });
+    await act(async () => { fireEvent.click(screen.getByTestId("demo-submit")); });
+    expect(await screen.findByTestId("login-error")).toHaveTextContent("Belə demo istifadəçi yoxdur");
+    expect(ctx.user).toBeNull();
   });
   it("successful login opens the identity resolved by the server", async () => {
     mockFetch(backend());

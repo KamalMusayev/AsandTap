@@ -42,8 +42,8 @@ export async function login(login: string, password: string): Promise<{ user: Us
 export interface DemoAccount { role: string; label: string }
 export const getDemoAccounts = (s?: AbortSignal) => json<{ enabled: boolean; accounts: DemoAccount[] }>("GET", "/api/auth/demo", undefined, s);
 /** Local hackathon demo only (backend flag + loopback): the BACKEND creates a normal session; no password exists in the browser. */
-export async function demoLogin(role: string): Promise<{ user: User; csrf_token: string }> {
-  const r = await json<{ user: User; csrf_token: string }>("POST", "/api/auth/demo-login", { role });
+export async function demoLogin(username: string): Promise<{ user: User; csrf_token: string }> {
+  const r = await json<{ user: User; csrf_token: string }>("POST", "/api/auth/demo-login", { username });
   setCsrf(r.csrf_token); return r;
 }
 export async function me(signal?: AbortSignal): Promise<{ user: User; csrf_token: string }> {

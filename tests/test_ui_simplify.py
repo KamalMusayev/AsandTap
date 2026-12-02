@@ -132,3 +132,15 @@ def test_answer_is_built_from_validated_incident_items_when_the_model_leaves_ans
     valid = {c["citation_id"] for c in r["citations"]}
     assert all(set(b["citation_ids"]) <= valid for b in r["answer_blocks"])
     assert not any(w["code"] == "answer_withheld" for w in r["warnings"])
+
+
+def test_demo_login_by_username_case_insensitive_and_clear_error(tools, tmp_path):
+    app = build(tools, tmp_path, demo=True)
+    c = client(app)
+    for name in ("admin", "manager", "production", "sales"):
+        r = client(app).post("/api/auth/demo-login", json={"username": f" {name.upper()} "})
+        assert r.status_code == 200 and r.json()["user"]["username"] == name
+    r = c.post("/api/auth/demo-login", json={"username": "root"})
+    assert r.status_code == 404 and r.json()["detail"]["code"] == "demo_unknown_user"
+    assert c.post("/api/auth/demo-login", json={}).status_code == 404
+    assert "password" not in str(client(app).post("/api/auth/demo-login", json={"username": "sales"}).json()).lower()

@@ -50,7 +50,7 @@ function reducer(s: State, a: Action): State {
 interface Ctx extends State {
   role: string | null;
   login(login: string, password: string): Promise<void>;
-  demoLogin(role: string): Promise<void>;
+  demoLogin(username: string): Promise<void>;
   logout(): Promise<void>;
   newConversation(): void;
   select(id: string): Promise<void>;
@@ -121,8 +121,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
     const r = await api.login(l, p);
     dropIdentity(r.user); await refreshConversations();
   }, [dropIdentity, refreshConversations]);
-  const demoLogin = useCallback(async (role: string) => {
-    const r = await api.demoLogin(role);
+  const demoLogin = useCallback(async (username: string) => {
+    const r = await api.demoLogin(username);
     dropIdentity(r.user); await refreshConversations();
   }, [dropIdentity, refreshConversations]);
   const logout = useCallback(async () => { try { await api.logout(); } finally { dropIdentity(null); } }, [dropIdentity]);

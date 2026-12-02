@@ -43,7 +43,8 @@ DOC_TITLES = {
 
 
 class DemoLoginBody(BaseModel):
-    role: str = Field(..., max_length=40)
+    username: str | None = Field(None, max_length=40)
+    role: str | None = Field(None, max_length=40)       # legacy alias of `username` (demo usernames equal their roles)
 
 
 class LoginBody(BaseModel):
@@ -219,9 +220,10 @@ def create_app(agent: InvestigationAgent | None = None, settings: Settings | Non
         origin = request.headers.get("origin")
         if origin and origin not in origins and origin != f"{request.url.scheme}://{request.headers.get('host', '')}":
             raise HTTPException(403, detail={"code": "bad_origin", "message": "Sorğunun mənşəyi icazəli deyil"})
-        if body.role not in {a["role"] for a in _demo_accounts()}:
-            raise HTTPException(404, detail={"code": "not_found", "message": "Demo hesab tapılmadı"})
-        user = next(u for u in auth.list_users() if u.username == body.role)
+        name = (body.username or body.role or "").strip().lower()
+        if not name or name not in {a["role"] for a in _demo_accounts()}:
+            raise HTTPException(404, detail={"code": "demo_unknown_user", "message": "Belə demo istifadəçi yoxdur. Yalnız admin, manager, production və sales mövcuddur."})
+        user = next(u for u in auth.list_users() if u.username == name)
         token, sess = auth.create_session(user)
         response.set_cookie(identity.COOKIE, token, max_age=int(settings.SESSION_TTL_HOURS * 3600), httponly=True, samesite="lax",
                             secure=settings.COOKIE_SECURE, path="/")
