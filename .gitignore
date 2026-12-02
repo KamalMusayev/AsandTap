@@ -1,0 +1,55 @@
+.venv/
+.venv*/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+node_modules/
+data/processed/*
+!data/processed/.gitkeep
+reports/*
+!reports/.gitkeep
+data/index/*
+!data/index/.gitkeep
+
+frontend/node_modules/
+frontend/dist/
+frontend/e2e/screenshots/*.log
+
+data/app/
+
+# AsandTap deployment assets
+!data/processed/full/
+!data/processed/full/**
+!data/index/full/
+!data/index/full/**
+
+# Environment and credentials
+.env.*
+!.env.example
+**/demo_credentials.txt
+*.pem
+*.key
+
+# Local application state
+data/app/
+
+# Development artifacts
+frontend/e2e/screenshots/
+frontend/e2e/*.log
+*.log
+*.pyc
+__pycache__/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Local backups and archives
+*.bak
+*.backup
+*.zip
+*.tar.gz
+backups/

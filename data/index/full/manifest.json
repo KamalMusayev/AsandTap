@@ -1,0 +1,20 @@
+{
+  "embedding_model": "BAAI/bge-m3",
+  "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "dimension": 1024,
+  "num_chunks": 3514,
+  "dtype": "float32",
+  "normalized": true,
+  "similarity": "cosine (dot product of L2-normalised vectors)",
+  "source_chunks_file": "retrieval_chunks.jsonl",
+  "source_chunks_sha256": "bdf34863442c41ad68742c3647df4e9ad51e8f3b003b86f8d603b2284ae59ebe",
+  "embed_text_version": "2",
+  "max_seq_length": 512,
+  "batch_size": 16,
+  "device": "mps",
+  "fingerprint": "ea926b0440736796e9e0d42e8baf230d2e8f94f928bd939561bae5a969482977",
+  "created_utc": "2026-12-01T18:40:33Z",
+  "build_seconds": 86.43,
+  "vectors_sha256": "01c6d7f2637e5e652d2b2fe67026c1566dbf91c33438811b696ced26da368cbc",
+  "index_bytes": 14393472
+}

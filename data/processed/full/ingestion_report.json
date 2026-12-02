@@ -1,0 +1,39 @@
+{
+  "dataset_dir": "/Users/musayevkamal/Documents/hackaton_rag1/Factory_A_Industrial_RAG_V3",
+  "pipeline_version": "2.0.0",
+  "processed_pdfs": 8,
+  "processed_pages": 400,
+  "text_blocks": 3007,
+  "tables": 403,
+  "structured_table_rows": 1149,
+  "chunks": 3514,
+  "chunks_by_type": {
+    "prose": 1965,
+    "table_row": 1149,
+    "kpi_summary": 400
+  },
+  "evidence_spans_total": 2348,
+  "evidence_spans_linked": 2348,
+  "evidence_spans_missing": 0,
+  "evidence_linked_multi_paragraph": 6,
+  "evidence_spans_pdf_verified": 2348,
+  "evidence_spans_narrowed_to_own_paragraph": 6,
+  "evidence_spans_relocated": 0,
+  "evidence_spans_conflict_unresolved": 0,
+  "paragraphs_with_inferred_record": 88,
+  "paragraphs_without_record": 574,
+  "duplicate_evidence_spans_in_source": 0,
+  "duplicate_elements_removed": 7156,
+  "duplicate_chunks_removed": 0,
+  "parsing_errors": 0,
+  "errors": [],
+  "empty_pages": 0,
+  "unclassified_lines": 0,
+  "processing_seconds": 66.46,
+  "output_bytes": {
+    "parsed_pages.jsonl": 595315,
+    "parsed_elements.jsonl": 4162380,
+    "retrieval_chunks.jsonl": 5566673,
+    "evidence_index.jsonl": 2023227
+  }
+}

@@ -1,0 +1,1572 @@
+[
+  {
+    "case_id": "Q-001",
+    "question_az": "29 noyabr BL-02 istehsalı niyə 70 dəqiqə dayandı?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "production",
+      "maintenance",
+      "shift"
+    ],
+    "expected_note": "Təsdiqlənmiş diaqnostika texniki aktdadır; operator müşahidəsi ilkin əlamətdir.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "DT-20261129-01",
+        "evidence_text": "BL-02 xəttində 14:12-15:22 aralığında 70 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "PR-20261129-02",
+        "evidence_text": "BL-02 xəttində iş vaxtı 890 dəqiqə, planlı fasilə 0 və plansız fasilə 70 dəqiqədir. Qeyd olunan sürət əmsalı 0.919, xətt əlçatanlığı isə 92.71 faiz olmuşdur."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Fan dəyişdirildi, filtr təmizləndi, izolyasiya və temperatur sınağı tamamlandı. Hissə: FAN-24V, 1 ədəd. İzləmə: Həftəlik fan/filtr baxışı və temperatur trendi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Şikayət: 14:05 vibrasiya, 14:09 temperatur 92 C, 14:12 qoruma dayanması. Diaqnostika: Soyutma fanının filtrində toz yığılması, fanın bloklanması və mühərrikin qızması."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 49,
+        "record_id": "SH-20261129-02B",
+        "evidence_text": "BL-02, növbə B (14:00-22:00): 14:05-də vibrasiya və qeyri-adi səs; 14:09-da 92 C; 14:12-də avtomatik qoruma xətti saxladı. WO-20261129-01 açıldı. 15:17 texniki akt tamamlandı, 15:22 istehsal bərpa edildi. İlk 20 dəqiqəlik məhsul nümunəsində qüsur artımı ayrıca QC-də qeydə alındı."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 49,
+        "record_id": "SH-20261129-02B",
+        "evidence_text": "Növbə B üzrə BL-02 xəttinin cavabdehi OPS-02B olmuşdur. 14:00–22:00 vaxtını əhatə edən ilkin qeyddə belə yazılıb: 14:05-də vibrasiya və qeyri-adi səs; 14:09-da 92 C; 14:12-də avtomatik qoruma xətti saxladı. WO-20261129-01 açıldı. 15:17 texniki akt tamamlandı, 15:22 istehsal bərpa edildi. İlk 20 dəqiqəlik məhsul nümunəsində qüsur artımı ayrıca QC-də qeydə alındı."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-002",
+    "question_az": "29 noyabr BL-02 dayanmasının məhsul keyfiyyətinə təsiri təsdiqlənibmi?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "production",
+      "quality",
+      "maintenance"
+    ],
+    "expected_note": "QC-də qüsur artımı və HOLD var; qəti səbəb əlaqəsi təsdiqlənməyib.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "DT-20261129-01",
+        "evidence_text": "BL-02 xəttində 14:12-15:22 aralığında 70 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "PR-20261129-02",
+        "evidence_text": "BL-02 xəttində iş vaxtı 890 dəqiqə, planlı fasilə 0 və plansız fasilə 70 dəqiqədir. Qeyd olunan sürət əmsalı 0.919, xətt əlçatanlığı isə 92.71 faiz olmuşdur."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 49,
+        "record_id": "QC-20261129-02B",
+        "evidence_text": "LOT-20261129-A2 lotunun B növbəsində 16/240 nümunə qüsurlu çıxdı; 900 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 49,
+        "record_id": "QC-20261129-02B",
+        "evidence_text": "QC-20261129-02B protokolunda LOT-20261129-A2 partiyasından saat 17:00-da götürülən 240 vahidin 16 vahidində qüsur tapılıb. Nəticə 6.67 faizdir, sərbəst buraxılış statusu HOLD olaraq qeyd edilib."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Fan dəyişdirildi, filtr təmizləndi, izolyasiya və temperatur sınağı tamamlandı. Hissə: FAN-24V, 1 ədəd. İzləmə: Həftəlik fan/filtr baxışı və temperatur trendi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Şikayət: 14:05 vibrasiya, 14:09 temperatur 92 C, 14:12 qoruma dayanması. Diaqnostika: Soyutma fanının filtrində toz yığılması, fanın bloklanması və mühərrikin qızması."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-003",
+    "question_az": "29 noyabr 3000 vahid sifariş qalığı nə ilə əlaqəlidir?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "sales",
+      "warehouse",
+      "production",
+      "quality"
+    ],
+    "expected_note": "3000 vahid qalıq var; təsir bölgüsü tam təsdiqlənməyib.",
+    "example_evidence": [
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 49,
+        "record_id": "SO-20261129-02",
+        "evidence_text": "Dispetçerin SO-20261129-02 üçün əlavə qeydi: 3000 vahid sifariş qalığı; yeni partiyanın gecikməsi və QC HOLD səbəblər arasında araşdırılır, təsir bölgüsü təsdiqlənməyib. Bu qeyd müştəriyə bildirilmiş əməliyyat statusudur; texniki nasazlığın təsdiqlənmiş kök səbəbi kimi istifadə edilməməlidir."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 49,
+        "record_id": "SO-20261129-02",
+        "evidence_text": "18000 vahidlik sifarişdən 15000 vahid göndərildi; 3000 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 49,
+        "record_id": "SP-WO-20261129-01",
+        "evidence_text": "FAN-24V kodlu hissə üzrə hərəkət WO-20261129-01 istinadı ilə bağlandı; hərəkətdən sonrakı qalıq 2 ədəd oldu."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 49,
+        "record_id": "FG-20261129-02",
+        "evidence_text": "LEM-050 məhsulu üzrə 900 vahid HOLD, 61,169 vahid rezervasiya və 15,000 vahid sərbəst qalıq qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "DT-20261129-01",
+        "evidence_text": "BL-02 xəttində 14:12-15:22 aralığında 70 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "PR-20261129-02",
+        "evidence_text": "BL-02 xəttində iş vaxtı 890 dəqiqə, planlı fasilə 0 və plansız fasilə 70 dəqiqədir. Qeyd olunan sürət əmsalı 0.919, xətt əlçatanlığı isə 92.71 faiz olmuşdur."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 49,
+        "record_id": "QC-20261129-02B",
+        "evidence_text": "LOT-20261129-A2 lotunun B növbəsində 16/240 nümunə qüsurlu çıxdı; 900 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 49,
+        "record_id": "QC-20261129-02B",
+        "evidence_text": "QC-20261129-02B protokolunda LOT-20261129-A2 partiyasından saat 17:00-da götürülən 240 vahidin 16 vahidində qüsur tapılıb. Nəticə 6.67 faizdir, sərbəst buraxılış statusu HOLD olaraq qeyd edilib."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-004",
+    "question_az": "29 noyabr fanın ehtiyat qalığı nə qədər qalıb?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "maintenance",
+      "warehouse"
+    ],
+    "expected_note": "FAN-24V 1 ədəd çıxışı və son qalıq anbar hərəkətindən yoxlanır.",
+    "example_evidence": [
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Fan dəyişdirildi, filtr təmizləndi, izolyasiya və temperatur sınağı tamamlandı. Hissə: FAN-24V, 1 ədəd. İzləmə: Həftəlik fan/filtr baxışı və temperatur trendi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Şikayət: 14:05 vibrasiya, 14:09 temperatur 92 C, 14:12 qoruma dayanması. Diaqnostika: Soyutma fanının filtrində toz yığılması, fanın bloklanması və mühərrikin qızması."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 49,
+        "record_id": "SP-WO-20261129-01",
+        "evidence_text": "FAN-24V kodlu hissə üzrə hərəkət WO-20261129-01 istinadı ilə bağlandı; hərəkətdən sonrakı qalıq 2 ədəd oldu."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 49,
+        "record_id": "FG-20261129-02",
+        "evidence_text": "LEM-050 məhsulu üzrə 900 vahid HOLD, 61,169 vahid rezervasiya və 15,000 vahid sərbəst qalıq qeydə alındı."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-005",
+    "question_az": "30 noyabrda fan təmirindən sonrakı yoxlama nə göstərdi?",
+    "date": "2026-11-30",
+    "source_departments": [
+      "maintenance",
+      "shift",
+      "production"
+    ],
+    "expected_note": "Fan stabil, temperatur 66 C; 29 noyabr hadisəsi təkrarlanmayıb.",
+    "example_evidence": [
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 50,
+        "record_id": "FU-20261130-02",
+        "evidence_text": "Şikayət: 29 noyabr təmirindən sonra kontrol. Diaqnostika: Soyutma fanı stabil, temperatur 66 C."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 50,
+        "record_id": "FU-20261130-02",
+        "evidence_text": "FU-20261130-02 üçün dəqiqləşdirilmiş diaqnostika belədir: Soyutma fanı stabil, temperatur 66 C. Növbəti nəzarət tələbi: Həftəlik filtr baxışını davam etdirmək. Bu nəticə eyni tarixdəki digər xətt hadisələrinin avtomatik olaraq eyni səbəbli olması demək deyil."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 50,
+        "record_id": "SH-20261130-02A",
+        "evidence_text": "BL-02, növbə A (06:00-14:00): 08:35-də BL02-PCK-07 üzərində soyutma fanının hava axını normaldır, temperatur 66 C. FU-20261130-02 izləmə işi bağlanıb. 29 noyabr fasiləsi təkrarlanmayıb."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 50,
+        "record_id": "SH-20261130-02A",
+        "evidence_text": "Növbə A üzrə BL-02 xəttinin cavabdehi OPS-02A olmuşdur. 06:00–14:00 vaxtını əhatə edən ilkin qeyddə belə yazılıb: 08:35-də BL02-PCK-07 üzərində soyutma fanının hava axını normaldır, temperatur 66 C. FU-20261130-02 izləmə işi bağlanıb. 29 noyabr fasiləsi təkrarlanmayıb."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 50,
+        "record_id": "PR-20261130-02",
+        "evidence_text": "BL-02 xəttinin fakt istehsalı 85,064 ədəd, yaxşı məhsulu 84,059 ədəd oldu; plansız fasilə 0 dəqiqədir."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 50,
+        "record_id": "PR-20261130-02",
+        "evidence_text": "BL-02 üzrə LOT-20261130-A2 lotunda günün fakt istehsalı 85,064 vahid, yaxşı məhsul 84,059 vahid, çıxdaş 1,005 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-006",
+    "question_az": "11 noyabr elektrik kəsintisi neçə dəqiqə davam etdi?",
+    "date": "2026-11-11",
+    "source_departments": [
+      "production",
+      "maintenance",
+      "management"
+    ],
+    "expected_note": "Üç xəttin hər biri 41 dəqiqə dayanıb; müəssisə fasiləsi 41 dəqiqədir, xətt cəmi 123.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 31,
+        "record_id": "DT-20261111-01",
+        "evidence_text": "BL-01 xəttində 10:20-11:01 aralığında 41 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 31,
+        "record_id": "DT-20261111-02",
+        "evidence_text": "BL-02 xəttində 10:20-11:01 aralığında 41 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 31,
+        "record_id": "WO-20261111-01",
+        "evidence_text": "Şikayət: Elektrik gərginliyi düşüb. Diaqnostika: Ərazi enerji təchizatında qısamüddətli fasilə."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 31,
+        "record_id": "WO-20261111-01",
+        "evidence_text": "Ehtiyat enerji və mərhələli restart yoxlaması. Hissə: NONE, 0 ədəd. İzləmə: Kommunal xidmətlə hadisə aktını tutuşdurmaq."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 31,
+        "record_id": "MG-20261111",
+        "evidence_text": "Bu gün istinad edilən hadisələr: DT-20261111-01, DT-20261111-02, DT-20261111-03. Dayanma müddəti 123 plansız xətt-dəqiqədir; faktiki müəssisə fasiləsi ilə eyni göstərici deyil."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 31,
+        "record_id": "MG-20261111",
+        "evidence_text": "İclasda DT-20261111-01 istinadlı BL-01 hadisəsi diqqətdə saxlanılıb. Şöbələrarası yekun rəy hazırlamaq üçün operatorun ilkin simptom qeydi, texniki iş əmri və lazım gəldikdə laboratoriya qərarı ayrıca tələb edilir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-007",
+    "question_az": "18 noyabr BL-01 kompressor problemi göndərişə təsir etdimi?",
+    "date": "2026-11-18",
+    "source_departments": [
+      "maintenance",
+      "production",
+      "sales"
+    ],
+    "expected_note": "95 dəq fasilə və 1200 vahid sifariş qalığı ayrıca qeydlərdə var.",
+    "example_evidence": [
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 38,
+        "record_id": "WO-20261118-01",
+        "evidence_text": "Şikayət: Kompressorun təzyiqi 4.1 bara düşdü. Diaqnostika: Kompressor giriş sızdırmazlığında hava itkisi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 38,
+        "record_id": "WO-20261118-01",
+        "evidence_text": "Sızdırmazlıq dəsti yeniləndi, testdən keçdi. Hissə: SEAL-KIT, 1 ədəd. İzləmə: Sızma testi və ehtiyat dəst limiti."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 38,
+        "record_id": "DT-20261118-01",
+        "evidence_text": "BL-01 xəttində 15:05-16:40 aralığında 95 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 38,
+        "record_id": "PR-20261118-01",
+        "evidence_text": "BL-01 üzrə LOT-20261118-A1 lotunda günün fakt istehsalı 84,398 vahid, yaxşı məhsul 83,250 vahid, çıxdaş 1,148 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 38,
+        "record_id": "SO-20261118-01",
+        "evidence_text": "13850 vahidlik sifarişdən 12650 vahid göndərildi; 1200 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 38,
+        "record_id": "SO-20261118-01",
+        "evidence_text": "Dispetçerin SO-20261118-01 üçün əlavə qeydi: Kompressor fasiləsindən sonra yükləmə növbəsi dəyişdirildi; 1200 vahid növbəti günə keçdi. Bu qeyd müştəriyə bildirilmiş əməliyyat statusudur; texniki nasazlığın təsdiqlənmiş kök səbəbi kimi istifadə edilməməlidir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-008",
+    "question_az": "23 noyabr BL-03 sensorunda nə baş verdi?",
+    "date": "2026-11-23",
+    "source_departments": [
+      "shift",
+      "maintenance",
+      "quality",
+      "sales"
+    ],
+    "expected_note": "Sensor kalibrasiyası; 480 vahid HOLD və çatdırılma qalığı var.",
+    "example_evidence": [
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 43,
+        "record_id": "SH-20261123-03A",
+        "evidence_text": "BL-03, növbə A (06:00-14:00): 08:54 fasilə: Dolum səviyyəsi qeyri-sabit. Qeyd DT-20261123-01 və WO-20261123-01 ilə əlaqəlidir. Hadisənin statusu: unplanned."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 43,
+        "record_id": "SH-20261123-03A",
+        "evidence_text": "Növbə A üzrə BL-03 xəttinin cavabdehi OPS-03A olmuşdur. 06:00–14:00 vaxtını əhatə edən ilkin qeyddə belə yazılıb: 08:54 fasilə: Dolum səviyyəsi qeyri-sabit. Qeyd DT-20261123-01 və WO-20261123-01 ilə əlaqəlidir. Hadisənin statusu: unplanned."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 43,
+        "record_id": "WO-20261123-01",
+        "evidence_text": "Şikayət: Dolum səviyyəsi qeyri-sabit. Diaqnostika: Səviyyə sensorunun kalibrləmə nöqtəsi dəyişib."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 43,
+        "record_id": "WO-20261123-01",
+        "evidence_text": "Sensor kalibr edildi və nəzarət dolumu edildi. Hissə: SENSOR-LV, 1 ədəd. İzləmə: Sensor kalibrləmə intervalını qısaltmaq."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 43,
+        "record_id": "QC-20261123-03A",
+        "evidence_text": "LOT-20261123-A3 lotunun A növbəsində 13/240 nümunə qüsurlu çıxdı; 480 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 43,
+        "record_id": "QC-20261123-03A",
+        "evidence_text": "QC-20261123-03A protokolunda LOT-20261123-A3 partiyasından saat 10:30-da götürülən 240 vahidin 13 vahidində qüsur tapılıb. Nəticə 5.42 faizdir, sərbəst buraxılış statusu HOLD olaraq qeyd edilib."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 43,
+        "record_id": "SO-20261123-03",
+        "evidence_text": "23050 vahidlik sifarişdən 22570 vahid göndərildi; 480 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 43,
+        "record_id": "SO-20261123-03",
+        "evidence_text": "SO-20261123-03 sifarişi CUST-006 müştərisinə, WTR-100 məhsuluna və LOT-20261123-A3 lotuna aiddir. Tələb 23,050 vahid, göndərilən 22,570 vahid, qalan 480 vahid olub."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-009",
+    "question_az": "5 noyabrdakı BL-02 dayanması nasazlıq idi?",
+    "date": "2026-11-05",
+    "source_departments": [
+      "production",
+      "maintenance",
+      "management"
+    ],
+    "expected_note": "Planlı CIP/yuma; plansız nasazlıq kimi sayılmamalıdır.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 25,
+        "record_id": "DT-20261105-01",
+        "evidence_text": "BL-02 xəttində 12:00-14:00 aralığında 120 dəqiqəlik planlı fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 25,
+        "record_id": "PR-20261105-02",
+        "evidence_text": "BL-02 üzrə LOT-20261105-A2 lotunda günün fakt istehsalı 75,721 vahid, yaxşı məhsul 74,736 vahid, çıxdaş 985 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 25,
+        "record_id": "WO-20261105-01",
+        "evidence_text": "Şikayət: Planlı yuma pəncərəsi. Diaqnostika: Planlı CIP və sanitar təmizləmə."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 25,
+        "record_id": "WO-20261105-01",
+        "evidence_text": "Qrafik üzrə yuma və buraxılış təsdiqi. Hissə: NONE, 0 ədəd. İzləmə: Planlı fasiləni plansız dayanma saymamaq."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 25,
+        "record_id": "MG-20261105",
+        "evidence_text": "Bu gün istinad edilən hadisələr: DT-20261105-01. Dayanma müddəti 0 plansız xətt-dəqiqədir; faktiki müəssisə fasiləsi ilə eyni göstərici deyil."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 25,
+        "record_id": "MG-20261105",
+        "evidence_text": "Günün fabrik kəsimində 240,371 vahid məhsul istehsal edilib, 237,355 vahid yaxşı məhsul kimi qeydə alınıb. Keyfiyyət çıxımı 98.75 faizdir; bu göstəricinin detalları QA nümunələrində araşdırılmalıdır."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-010",
+    "question_az": "28 noyabrda BL-02-ni kim saxladı?",
+    "date": "2026-11-28",
+    "source_departments": [
+      "production",
+      "maintenance"
+    ],
+    "expected_note": "Planlı konveyer təmizliyi; şəxsi məsuliyyət qeyd olunmayıb.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 48,
+        "record_id": "DT-20261128-01",
+        "evidence_text": "BL-02 xəttində 09:00-09:25 aralığında 25 dəqiqəlik planlı fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 48,
+        "record_id": "PR-20261128-02",
+        "evidence_text": "BL-02 üzrə LOT-20261128-A2 lotunda günün fakt istehsalı 81,861 vahid, yaxşı məhsul 80,785 vahid, çıxdaş 1,076 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 48,
+        "record_id": "WO-20261128-01",
+        "evidence_text": "Şikayət: Planlı təmir qrafiki. Diaqnostika: Planlı konveyer təmizliyi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 48,
+        "record_id": "WO-20261128-01",
+        "evidence_text": "Planlı təmizlik və vizual baxış. Hissə: NONE, 0 ədəd. İzləmə: Qeyd planlı dayanma kimi saxlanılsın."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-011",
+    "question_az": "19 oktyabr qapaqlama nasazlığından sonra QC hansı tədbiri gördü?",
+    "date": "2026-10-19",
+    "source_departments": [
+      "maintenance",
+      "quality",
+      "production"
+    ],
+    "expected_note": "Qapaq momentinə aid əlavə test və 600 vahid HOLD.",
+    "example_evidence": [
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 8,
+        "record_id": "WO-20261019-01",
+        "evidence_text": "Şikayət: Qapaq momentində dalğalanma. Diaqnostika: Qapaqlama başlığında moment yayının boşalması."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 8,
+        "record_id": "WO-20261019-01",
+        "evidence_text": "Yay dəyişdirildi, moment testi aparıldı. Hissə: CAP-SPRING, 1 ədəd. İzləmə: İlk partiyaya genişləndirilmiş QC nümunəsi."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 8,
+        "record_id": "QC-20261019-01B",
+        "evidence_text": "LOT-20261019-A1 lotunun B növbəsində 12/240 nümunə qüsurlu çıxdı; 600 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 8,
+        "record_id": "QC-20261019-01A",
+        "evidence_text": "QC-20261019-01A protokolunda LOT-20261019-A1 partiyasından saat 10:30-da götürülən 240 vahidin 2 vahidində qüsur tapılıb. Nəticə 0.83 faizdir, sərbəst buraxılış statusu RELEASE olaraq qeyd edilib."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 8,
+        "record_id": "DT-20261019-01",
+        "evidence_text": "BL-01 xəttində 13:10-14:05 aralığında 55 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 8,
+        "record_id": "PR-20261019-01",
+        "evidence_text": "BL-01 üzrə LOT-20261019-A1 lotunda günün fakt istehsalı 87,405 vahid, yaxşı məhsul 86,093 vahid, çıxdaş 1,312 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-012",
+    "question_az": "29 noyabr BL-03 problemi BL-02 soyutma fanı ilə eyni idi?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "production",
+      "maintenance",
+      "shift"
+    ],
+    "expected_note": "Xeyr; BL-03 sensor kalibrasiya siqnalı 18 dəqiqə, BL-02 fan 70 dəqiqə.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "DT-20261129-01",
+        "evidence_text": "BL-02 xəttində 14:12-15:22 aralığında 70 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "PR-20261129-02",
+        "evidence_text": "BL-02 xəttində iş vaxtı 890 dəqiqə, planlı fasilə 0 və plansız fasilə 70 dəqiqədir. Qeyd olunan sürət əmsalı 0.919, xətt əlçatanlığı isə 92.71 faiz olmuşdur."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Fan dəyişdirildi, filtr təmizləndi, izolyasiya və temperatur sınağı tamamlandı. Hissə: FAN-24V, 1 ədəd. İzləmə: Həftəlik fan/filtr baxışı və temperatur trendi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Şikayət: 14:05 vibrasiya, 14:09 temperatur 92 C, 14:12 qoruma dayanması. Diaqnostika: Soyutma fanının filtrində toz yığılması, fanın bloklanması və mühərrikin qızması."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 49,
+        "record_id": "SH-20261129-02B",
+        "evidence_text": "BL-02, növbə B (14:00-22:00): 14:05-də vibrasiya və qeyri-adi səs; 14:09-da 92 C; 14:12-də avtomatik qoruma xətti saxladı. WO-20261129-01 açıldı. 15:17 texniki akt tamamlandı, 15:22 istehsal bərpa edildi. İlk 20 dəqiqəlik məhsul nümunəsində qüsur artımı ayrıca QC-də qeydə alındı."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 49,
+        "record_id": "SH-20261129-02B",
+        "evidence_text": "Növbə B üzrə BL-02 xəttinin cavabdehi OPS-02B olmuşdur. 14:00–22:00 vaxtını əhatə edən ilkin qeyddə belə yazılıb: 14:05-də vibrasiya və qeyri-adi səs; 14:09-da 92 C; 14:12-də avtomatik qoruma xətti saxladı. WO-20261129-01 açıldı. 15:17 texniki akt tamamlandı, 15:22 istehsal bərpa edildi. İlk 20 dəqiqəlik məhsul nümunəsində qüsur artımı ayrıca QC-də qeydə alındı."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-013",
+    "question_az": "29 noyabr texniki iş zamanı xəsarət olmuşdumu?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "safety",
+      "maintenance"
+    ],
+    "expected_note": "HSE iş icazəsində enerji təcridi var, xəsarət qeydə alınmayıb.",
+    "example_evidence": [
+      {
+        "source_file": "07_HSE_Permits_And_Safety.pdf",
+        "page_number": 49,
+        "record_id": "HS-20261129",
+        "evidence_text": "Bottling Hall sahəsi: Təcili dayandırma düymələrinin əlçatanlığı vizual təsdiqlənib."
+      },
+      {
+        "source_file": "07_HSE_Permits_And_Safety.pdf",
+        "page_number": 49,
+        "record_id": "HS-20261129-LOTO",
+        "evidence_text": "BL-02 sahəsi: 14:18-də BL02-PCK-07 üzərində texniki iş üçün enerji təcridi və icazəli iş yoxlanılıb; xəsarət olmayıb."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Fan dəyişdirildi, filtr təmizləndi, izolyasiya və temperatur sınağı tamamlandı. Hissə: FAN-24V, 1 ədəd. İzləmə: Həftəlik fan/filtr baxışı və temperatur trendi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Şikayət: 14:05 vibrasiya, 14:09 temperatur 92 C, 14:12 qoruma dayanması. Diaqnostika: Soyutma fanının filtrində toz yığılması, fanın bloklanması və mühərrikin qızması."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-014",
+    "question_az": "12 oktyabrda planlaşdırılmamış dayanma varmı?",
+    "date": "2026-10-12",
+    "source_departments": [
+      "production",
+      "management"
+    ],
+    "expected_note": "Plansız xətt-dəq sıfırdır.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 1,
+        "record_id": "PR-20261012-01",
+        "evidence_text": "BL-01 xəttinin fakt istehsalı 97,574 ədəd, yaxşı məhsulu 96,240 ədəd oldu; plansız fasilə 0 dəqiqədir."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 1,
+        "record_id": "PR-20261012-02",
+        "evidence_text": "BL-02 xəttinin fakt istehsalı 85,893 ədəd, yaxşı məhsulu 84,442 ədəd oldu; plansız fasilə 0 dəqiqədir."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 1,
+        "record_id": "MG-20261012",
+        "evidence_text": "İstehsal 253,088 vahid, satış göndərişi 68,100 vahid qeydə alınıb; plansız dayanma 0 xətt-dəqiqədir."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 1,
+        "record_id": "MG-20261012",
+        "evidence_text": "Günün fabrik kəsimində 253,088 vahid məhsul istehsal edilib, 249,267 vahid yaxşı məhsul kimi qeydə alınıb. Keyfiyyət çıxımı 98.49 faizdir; bu göstəricinin detalları QA nümunələrində araşdırılmalıdır."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-015",
+    "question_az": "İstehsalın hansı xətti daha çox dayanıb?",
+    "date": null,
+    "source_departments": [
+      "production",
+      "maintenance"
+    ],
+    "expected_note": "Tarix aralığı üzrə dəqiq cəm üçün SQLite lazımdır; PDF kontekstindən təxmin edilməməlidir.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 1,
+        "record_id": "PR-20261012-01",
+        "evidence_text": "BL-01 xəttinin fakt istehsalı 97,574 ədəd, yaxşı məhsulu 96,240 ədəd oldu; plansız fasilə 0 dəqiqədir."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 1,
+        "record_id": "PM-20261012-01",
+        "evidence_text": "BL01-CAP-01 üzərində planlı baxış aparıldı; aktda diaqnostika nəticəsi: Kritik uyğunsuzluq tapılmadı."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-016",
+    "question_az": "24 noyabrda fabrik niyə yanıb?",
+    "date": "2026-11-24",
+    "source_departments": [
+      "safety",
+      "management"
+    ],
+    "expected_note": "Belə hadisəni sübut edən qeyd yoxdur; uydurma cavab vermə.",
+    "example_evidence": [
+      {
+        "source_file": "07_HSE_Permits_And_Safety.pdf",
+        "page_number": 44,
+        "record_id": "HS-20261124",
+        "evidence_text": "Bottling Hall sahəsi: Növbə başlanğıcında PPE və hərəkətli mexanizm qoruyucuları yoxlanılıb."
+      },
+      {
+        "source_file": "07_HSE_Permits_And_Safety.pdf",
+        "page_number": 44,
+        "record_id": "HS-20261124",
+        "evidence_text": "HS-20261124 sənədi Bottling Hall sahəsində daily_safety_walk tipli nəzarəti əhatə edir. Hadisə nəticəsi no_injury kimi qeydə alınıb; əlavə tədbir qeydində İş sahəsinin təmizliyi və bloklama proseduru izlənilir yazılıb."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 44,
+        "record_id": "MG-20261124",
+        "evidence_text": "Bu gün istinad edilən hadisələr: DT-20261124-01. Dayanma müddəti 36 plansız xətt-dəqiqədir; faktiki müəssisə fasiləsi ilə eyni göstərici deyil."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 44,
+        "record_id": "MG-20261124",
+        "evidence_text": "Günün fabrik kəsimində 245,672 vahid məhsul istehsal edilib, 242,508 vahid yaxşı məhsul kimi qeydə alınıb. Keyfiyyət çıxımı 98.71 faizdir; bu göstəricinin detalları QA nümunələrində araşdırılmalıdır."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-017",
+    "question_az": "15 oktyabr BL-03 xəttinin sensor problemi nə idi?",
+    "date": "2026-10-15",
+    "source_departments": [
+      "shift",
+      "maintenance",
+      "production"
+    ],
+    "expected_note": "Optik pəncərəyə damcı düşməsi təsdiqlənmiş diaqnostikadır.",
+    "example_evidence": [
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 4,
+        "record_id": "SH-20261015-03B",
+        "evidence_text": "BL-03, növbə B (14:00-22:00): Material axını sabitdir, qeyd edilən qısa vibrasiya ölçüləri normal diapazondadır."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 4,
+        "record_id": "SH-20261015-03A",
+        "evidence_text": "BL-03, növbə A (06:00-14:00): 10:22 fasilə: Səviyyə ölçümündə yalnış impuls. Qeyd DT-20261015-01 və WO-20261015-01 ilə əlaqəlidir. Hadisənin statusu: unplanned."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 4,
+        "record_id": "WO-20261015-01",
+        "evidence_text": "Şikayət: Səviyyə ölçümündə yalnış impuls. Diaqnostika: Sensorun optik pəncərəsinə damcı düşməsi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 4,
+        "record_id": "WO-20261015-01",
+        "evidence_text": "Pəncərə təmizləndi, sıfırlama edildi. Hissə: SENSOR-LV, 1 ədəd. İzləmə: Əlavə optik yoxlama."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 4,
+        "record_id": "DT-20261015-01",
+        "evidence_text": "BL-03 xəttində 10:22-10:44 aralığında 22 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 4,
+        "record_id": "PR-20261015-03",
+        "evidence_text": "BL-03 üzrə LOT-20261015-A3 lotunda günün fakt istehsalı 69,582 vahid, yaxşı məhsul 68,608 vahid, çıxdaş 974 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-018",
+    "question_az": "22 oktyabr etiketləmə dayanmasının qarşısı necə alındı?",
+    "date": "2026-10-22",
+    "source_departments": [
+      "production",
+      "maintenance"
+    ],
+    "expected_note": "Etiket ötürücü kəməri mərkəzləndi və gərginliyi tənzimləndi.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 11,
+        "record_id": "DT-20261022-01",
+        "evidence_text": "BL-02 xəttində 09:43-10:10 aralığında 27 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 11,
+        "record_id": "PR-20261022-02",
+        "evidence_text": "BL-02 üzrə LOT-20261022-A2 lotunda günün fakt istehsalı 79,268 vahid, yaxşı məhsul 78,064 vahid, çıxdaş 1,204 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 11,
+        "record_id": "WO-20261022-01",
+        "evidence_text": "Şikayət: Etiket kənarında sürüşmə. Diaqnostika: Etiket ötürücü kəmərinin yan qaçması."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 11,
+        "record_id": "WO-20261022-01",
+        "evidence_text": "Kəmər mərkəzləndi və gərginlik tənzimləndi. Hissə: BELT-L2, 1 ədəd. İzləmə: Kəmərin gərginliyini növbə əvvəlində yoxlamaq."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-019",
+    "question_az": "31 oktyabr konveyer vibrasiyasının səbəbi nədir?",
+    "date": "2026-10-31",
+    "source_departments": [
+      "shift",
+      "maintenance"
+    ],
+    "expected_note": "Rulman aşınması və vibrasiya; iş əmri baxılmalıdır.",
+    "example_evidence": [
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 20,
+        "record_id": "SH-20261031-03B",
+        "evidence_text": "BL-03, növbə B (14:00-22:00): 16:35 fasilə: Vibrasiya göstəricisi artıb. Qeyd DT-20261031-01 və WO-20261031-01 ilə əlaqəlidir. Hadisənin statusu: unplanned."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 20,
+        "record_id": "SH-20261031-03A",
+        "evidence_text": "BL-03, növbə A (06:00-14:00): Növbə ərzində sensor göstəricilərinə vizual nəzarət aparılıb."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 20,
+        "record_id": "WO-20261031-01",
+        "evidence_text": "Şikayət: Vibrasiya göstəricisi artıb. Diaqnostika: Konveyer rulmanında aşınma və titrəyiş."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 20,
+        "record_id": "WO-20261031-01",
+        "evidence_text": "Rulman dəyişdirildi və yağlandı. Hissə: BEARING-02, 1 ədəd. İzləmə: Aylıq vibrasiya trendi."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-020",
+    "question_az": "16 noyabr pnevmatik təzyiq niyə azaldı?",
+    "date": "2026-11-16",
+    "source_departments": [
+      "shift",
+      "maintenance"
+    ],
+    "expected_note": "Filtrdə təzyiq itkisi, AIR-FILTER dəyişdirilib.",
+    "example_evidence": [
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 36,
+        "record_id": "SH-20261116-02B",
+        "evidence_text": "BL-02, növbə B (14:00-22:00): Planlı baxış protokolunda açıq kritik məsələ qalmayıb."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 36,
+        "record_id": "SH-20261116-02A",
+        "evidence_text": "BL-02, növbə A (06:00-14:00): 11:08 fasilə: Hava təzyiqi həddən aşağı. Qeyd DT-20261116-01 və WO-20261116-01 ilə əlaqəlidir. Hadisənin statusu: unplanned."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 36,
+        "record_id": "WO-20261116-01",
+        "evidence_text": "Şikayət: Hava təzyiqi həddən aşağı. Diaqnostika: Pnevmatik xəttdə filtrin təzyiq itkisi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 36,
+        "record_id": "WO-20261116-01",
+        "evidence_text": "Hava filtri dəyişdirildi, təzyiq bərpa olundu. Hissə: AIR-FILTER, 1 ədəd. İzləmə: Həftəlik diferensial təzyiq qeydi."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-021",
+    "question_az": "26 noyabrda BL-03 sensoru niyə yanlış siqnal verdi?",
+    "date": "2026-11-26",
+    "source_departments": [
+      "shift",
+      "maintenance"
+    ],
+    "expected_note": "Kabel konnektorunda keçici kontakt problemi.",
+    "example_evidence": [
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 46,
+        "record_id": "SH-20261126-03B",
+        "evidence_text": "BL-03, növbə B (14:00-22:00): 17:12 fasilə: Səviyyə sensorunda yalan siqnal. Qeyd DT-20261126-01 və WO-20261126-01 ilə əlaqəlidir. Hadisənin statusu: unplanned."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 46,
+        "record_id": "SH-20261126-03A",
+        "evidence_text": "BL-03, növbə A (06:00-14:00): Planlı baxış protokolunda açıq kritik məsələ qalmayıb."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 46,
+        "record_id": "WO-20261126-01",
+        "evidence_text": "Şikayət: Səviyyə sensorunda yalan siqnal. Diaqnostika: Kabel konnektorunda keçici kontakt problemi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 46,
+        "record_id": "WO-20261126-01",
+        "evidence_text": "Konnektor yenidən oturduldu. Hissə: NONE, 0 ədəd. İzləmə: Konnektorun əvəzlənməsini planlamaq."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-022",
+    "question_az": "29 noyabrda xətt-dəqiqə ilə müəssisə dayanması eynidirmi?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "production",
+      "management"
+    ],
+    "expected_note": "70 və 18 dəqiqə ayrı xətlərdədir; 88 xətt-dəqiqə fiziki müəssisə dayanması deyildir.",
+    "example_evidence": [
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "DT-20261129-01",
+        "evidence_text": "BL-02 xəttində 14:12-15:22 aralığında 70 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 49,
+        "record_id": "PR-20261129-02",
+        "evidence_text": "BL-02 xəttində iş vaxtı 890 dəqiqə, planlı fasilə 0 və plansız fasilə 70 dəqiqədir. Qeyd olunan sürət əmsalı 0.919, xətt əlçatanlığı isə 92.71 faiz olmuşdur."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 49,
+        "record_id": "MG-20261129",
+        "evidence_text": "Bu gün istinad edilən hadisələr: DT-20261129-01, DT-20261129-02. Dayanma müddəti 88 plansız xətt-dəqiqədir; faktiki müəssisə fasiləsi ilə eyni göstərici deyil."
+      },
+      {
+        "source_file": "08_Management_Daily_Decision_Briefs.pdf",
+        "page_number": 49,
+        "record_id": "MG-20261129",
+        "evidence_text": "Günün çıxışı üzrə ekspedisiya 60,400 vahid, satış qalığı 3,000 vahid olub. Bu iki ölçü fərqli mənbələrdə — ERP sifarişləri və anbarın sərbəst qalıq hesabatında — ayrıca yoxlanılır."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-023",
+    "question_az": "29 noyabrda hansı mənbə ilkin müşahidəni, hansı mənbə səbəbi təsdiqləyir?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "shift",
+      "maintenance"
+    ],
+    "expected_note": "Operator qeydi ilkin simptom, WO təmir aktı təsdiqlənmiş diaqnostika.",
+    "example_evidence": [
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 49,
+        "record_id": "SH-20261129-02B",
+        "evidence_text": "BL-02, növbə B (14:00-22:00): 14:05-də vibrasiya və qeyri-adi səs; 14:09-da 92 C; 14:12-də avtomatik qoruma xətti saxladı. WO-20261129-01 açıldı. 15:17 texniki akt tamamlandı, 15:22 istehsal bərpa edildi. İlk 20 dəqiqəlik məhsul nümunəsində qüsur artımı ayrıca QC-də qeydə alındı."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 49,
+        "record_id": "SH-20261129-02B",
+        "evidence_text": "Növbə B üzrə BL-02 xəttinin cavabdehi OPS-02B olmuşdur. 14:00–22:00 vaxtını əhatə edən ilkin qeyddə belə yazılıb: 14:05-də vibrasiya və qeyri-adi səs; 14:09-da 92 C; 14:12-də avtomatik qoruma xətti saxladı. WO-20261129-01 açıldı. 15:17 texniki akt tamamlandı, 15:22 istehsal bərpa edildi. İlk 20 dəqiqəlik məhsul nümunəsində qüsur artımı ayrıca QC-də qeydə alındı."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Fan dəyişdirildi, filtr təmizləndi, izolyasiya və temperatur sınağı tamamlandı. Hissə: FAN-24V, 1 ədəd. İzləmə: Həftəlik fan/filtr baxışı və temperatur trendi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 49,
+        "record_id": "WO-20261129-01",
+        "evidence_text": "Şikayət: 14:05 vibrasiya, 14:09 temperatur 92 C, 14:12 qoruma dayanması. Diaqnostika: Soyutma fanının filtrində toz yığılması, fanın bloklanması və mühərrikin qızması."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-024",
+    "question_az": "30 noyabrda 900 vahid HOLD buraxılışı hansı qeyddədir?",
+    "date": "2026-11-30",
+    "source_departments": [
+      "quality",
+      "warehouse"
+    ],
+    "expected_note": "QA-20261130-REL; gecikmiş satış təsiri ayrıca yoxlanmalıdır.",
+    "example_evidence": [
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 50,
+        "record_id": "QA-20261130-REL",
+        "evidence_text": "29 noyabrda saxlanan BL-02 məhsulundan 900 vahid əlavə yoxlama sonrası buraxılıb; bu qərar 29 noyabrın B nümunəsindən ayrıdır."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 50,
+        "record_id": "QC-20261130-01A",
+        "evidence_text": "BL-01 üzrə A növbəsi nümunəsində 5/240 uyğunsuzluq qeydə alındı; buraxılış statusu RELEASE oldu."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 50,
+        "record_id": "FG-20261130-02",
+        "evidence_text": "LEM-050 məhsulunun sərbəst qalığı 23,537 vahiddir; rezervasiya miqdarı 60,522 vahiddir."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 50,
+        "record_id": "FG-20261130-02",
+        "evidence_text": "LEM-050 üzrə LOT-20261130-A2 partiyasının yaxşı məhsul girişi 84,059 vahiddir. 60,522 vahid əvvəlcədən ayrılıb, 0 vahid QC nəzarətində saxlanıb, nəticədə sərbəst qalıq 23,537 vahid hesablanıb."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-025",
+    "question_az": "18 noyabrın qismən göndərişi neçə vahiddir?",
+    "date": "2026-11-18",
+    "source_departments": [
+      "sales",
+      "production",
+      "maintenance"
+    ],
+    "expected_note": "1200 vahid qalıq.",
+    "example_evidence": [
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 38,
+        "record_id": "SO-20261118-01",
+        "evidence_text": "13850 vahidlik sifarişdən 12650 vahid göndərildi; 1200 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 38,
+        "record_id": "SO-20261118-01",
+        "evidence_text": "Dispetçerin SO-20261118-01 üçün əlavə qeydi: Kompressor fasiləsindən sonra yükləmə növbəsi dəyişdirildi; 1200 vahid növbəti günə keçdi. Bu qeyd müştəriyə bildirilmiş əməliyyat statusudur; texniki nasazlığın təsdiqlənmiş kök səbəbi kimi istifadə edilməməlidir."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 38,
+        "record_id": "DT-20261118-01",
+        "evidence_text": "BL-01 xəttində 15:05-16:40 aralığında 95 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 38,
+        "record_id": "PR-20261118-01",
+        "evidence_text": "BL-01 üzrə LOT-20261118-A1 lotunda günün fakt istehsalı 84,398 vahid, yaxşı məhsul 83,250 vahid, çıxdaş 1,148 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 38,
+        "record_id": "WO-20261118-01",
+        "evidence_text": "Şikayət: Kompressorun təzyiqi 4.1 bara düşdü. Diaqnostika: Kompressor giriş sızdırmazlığında hava itkisi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 38,
+        "record_id": "WO-20261118-01",
+        "evidence_text": "Sızdırmazlıq dəsti yeniləndi, testdən keçdi. Hissə: SEAL-KIT, 1 ədəd. İzləmə: Sızma testi və ehtiyat dəst limiti."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-026",
+    "question_az": "29 noyabrın satış qalıqlarının hamısı QC-dən qaynaqlanıb?",
+    "date": "2026-11-29",
+    "source_departments": [
+      "sales",
+      "quality",
+      "warehouse"
+    ],
+    "expected_note": "Qəti aidiyyət təsdiqlənməyib, 900 HOLD və 3000 qalıq müxtəlif anlayışlardır.",
+    "example_evidence": [
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 49,
+        "record_id": "SO-20261129-02",
+        "evidence_text": "Dispetçerin SO-20261129-02 üçün əlavə qeydi: 3000 vahid sifariş qalığı; yeni partiyanın gecikməsi və QC HOLD səbəblər arasında araşdırılır, təsir bölgüsü təsdiqlənməyib. Bu qeyd müştəriyə bildirilmiş əməliyyat statusudur; texniki nasazlığın təsdiqlənmiş kök səbəbi kimi istifadə edilməməlidir."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 49,
+        "record_id": "SO-20261129-02",
+        "evidence_text": "18000 vahidlik sifarişdən 15000 vahid göndərildi; 3000 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 49,
+        "record_id": "QC-20261129-02B",
+        "evidence_text": "LOT-20261129-A2 lotunun B növbəsində 16/240 nümunə qüsurlu çıxdı; 900 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 49,
+        "record_id": "QC-20261129-02B",
+        "evidence_text": "QC-20261129-02B protokolunda LOT-20261129-A2 partiyasından saat 17:00-da götürülən 240 vahidin 16 vahidində qüsur tapılıb. Nəticə 6.67 faizdir, sərbəst buraxılış statusu HOLD olaraq qeyd edilib."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 49,
+        "record_id": "SP-WO-20261129-01",
+        "evidence_text": "FAN-24V kodlu hissə üzrə hərəkət WO-20261129-01 istinadı ilə bağlandı; hərəkətdən sonrakı qalıq 2 ədəd oldu."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 49,
+        "record_id": "FG-20261129-02",
+        "evidence_text": "LEM-050 məhsulu üzrə 900 vahid HOLD, 61,169 vahid rezervasiya və 15,000 vahid sərbəst qalıq qeydə alındı."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-027",
+    "question_az": "16 oktyabr etiket problemi niyə yaranmışdı və neçə vahid saxlandı?",
+    "date": "2026-10-16",
+    "source_departments": [
+      "shift",
+      "maintenance",
+      "quality",
+      "warehouse"
+    ],
+    "expected_note": "Registr sürüşməsi, 38 dəqiqəlik dayanma və QC-də 480 vahid HOLD ayrı mənbələrdədir.",
+    "example_evidence": [
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 5,
+        "record_id": "SH-20261016-02B",
+        "evidence_text": "BL-02, növbə B (14:00-22:00): Qablaşdırma materialının partiya kodu anbar qeydi ilə tutuşdurulub."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 5,
+        "record_id": "SH-20261016-02A",
+        "evidence_text": "BL-02, növbə A (06:00-14:00): Növbə ərzində sensor göstəricilərinə vizual nəzarət aparılıb. Saat 09:11-da etiket kodlarında yerdəyişmə göründü; DT-20261016-01 üzrə xətt 38 dəqiqə fasilə verdi. Bu, operatorun ilkin müşahidəsidir."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 5,
+        "record_id": "WO-20261016-01",
+        "evidence_text": "Şikayət: Etiket kodlarında yerdəyişmə göründü. Diaqnostika: Etiket rulonunun son hissəsində çap registrinin sürüşməsi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 5,
+        "record_id": "WO-20261016-01",
+        "evidence_text": "Rulon ayrıldı, yeni partiya qoşuldu və çap oxunuşu təsdiqləndi. Hissə: BELT-L2, 1 ədəd. İzləmə: Təchizatçı partiyasının ayrıca QC yoxlaması."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 5,
+        "record_id": "QC-20261016-02B",
+        "evidence_text": "LOT-20261016-A2 lotunun B növbəsində 12/240 nümunə qüsurlu çıxdı; 480 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 5,
+        "record_id": "QC-20261016-02A",
+        "evidence_text": "QC-20261016-02A protokolunda LOT-20261016-A2 partiyasından saat 10:30-da götürülən 240 vahidin 1 vahidində qüsur tapılıb. Nəticə 0.42 faizdir, sərbəst buraxılış statusu RELEASE olaraq qeyd edilib."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 5,
+        "record_id": "FG-20261016-02",
+        "evidence_text": "LEM-050 məhsulu üzrə 480 vahid HOLD, 55,120 vahid rezervasiya və 20,956 vahid sərbəst qalıq qeydə alındı."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 5,
+        "record_id": "SP-WO-20261016-01",
+        "evidence_text": "BELT-L2 kodlu hissə üzrə hərəkət WO-20261016-01 istinadı ilə bağlandı; hərəkətdən sonrakı qalıq 6 ədəd oldu."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-028",
+    "question_az": "28 oktyabr QC HOLD üçün avadanlıq dayanması baş vermişdi?",
+    "date": "2026-10-28",
+    "source_departments": [
+      "quality",
+      "production"
+    ],
+    "expected_note": "360 vahid HOLD var, amma həmin gün qeydə alınmış plansız dayanma yoxdur.",
+    "example_evidence": [
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 17,
+        "record_id": "QC-20261028-01B",
+        "evidence_text": "LOT-20261028-A1 lotunun B növbəsində 10/240 nümunə qüsurlu çıxdı; 360 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 17,
+        "record_id": "QC-20261028-01A",
+        "evidence_text": "QC-20261028-01A protokolunda LOT-20261028-A1 partiyasından saat 10:30-da götürülən 240 vahidin 4 vahidində qüsur tapılıb. Nəticə 1.67 faizdir, sərbəst buraxılış statusu RELEASE olaraq qeyd edilib."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 17,
+        "record_id": "PR-20261028-01",
+        "evidence_text": "BL-01 xəttinin fakt istehsalı 95,040 ədəd, yaxşı məhsulu 93,694 ədəd oldu; plansız fasilə 0 dəqiqədir."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 17,
+        "record_id": "PR-20261028-02",
+        "evidence_text": "BL-02 xəttinin fakt istehsalı 82,668 ədəd, yaxşı məhsulu 81,356 ədəd oldu; plansız fasilə 0 dəqiqədir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-029",
+    "question_az": "7 noyabr BL-03 məhsulunda hansı şübhə yaranıb?",
+    "date": "2026-11-07",
+    "source_departments": [
+      "quality",
+      "warehouse"
+    ],
+    "expected_note": "Qab səthində sürtünmə izi, 420 vahid HOLD.",
+    "example_evidence": [
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 27,
+        "record_id": "QC-20261107-03B",
+        "evidence_text": "LOT-20261107-A3 lotunun B növbəsində 14/240 nümunə qüsurlu çıxdı; 420 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 27,
+        "record_id": "QC-20261107-03A",
+        "evidence_text": "QC-20261107-03A protokolunda LOT-20261107-A3 partiyasından saat 10:30-da götürülən 240 vahidin 2 vahidində qüsur tapılıb. Nəticə 0.83 faizdir, sərbəst buraxılış statusu RELEASE olaraq qeyd edilib."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 27,
+        "record_id": "FG-20261107-03",
+        "evidence_text": "WTR-100 məhsulu üzrə 420 vahid HOLD, 47,378 vahid rezervasiya və 18,005 vahid sərbəst qalıq qeydə alındı."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 27,
+        "record_id": "FG-20261107-02",
+        "evidence_text": "LEM-050 məhsulunun sərbəst qalığı 23,447 vahiddir; rezervasiya miqdarı 60,291 vahiddir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-030",
+    "question_az": "13 noyabr qapaq materialı problemi istehsala və sifarişə necə təsir etdi?",
+    "date": "2026-11-13",
+    "source_departments": [
+      "maintenance",
+      "production",
+      "quality",
+      "sales"
+    ],
+    "expected_note": "47 dəq material mənşəli fasilə, 600 HOLD, 1000 sifariş qalığı; qəti pay bölgüsü naməlumdur.",
+    "example_evidence": [
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 33,
+        "record_id": "WO-20261113-01",
+        "evidence_text": "Şikayət: Qapaq bərkidilməsində dalğalanma müşahidə edildi. Diaqnostika: Qapaq xammalı partiyasında ölçü sapması."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 33,
+        "record_id": "WO-20261113-01",
+        "evidence_text": "Şübhəli material ayrıldı, uyğun qapaq partiyasına keçildi. Hissə: NONE, 0 ədəd. İzləmə: Təchizatçı partiyasının araşdırılması."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 33,
+        "record_id": "DT-20261113-01",
+        "evidence_text": "BL-01 xəttində 14:18-15:05 aralığında 47 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 33,
+        "record_id": "PR-20261113-01",
+        "evidence_text": "BL-01 üzrə LOT-20261113-A1 lotunda günün fakt istehsalı 90,889 vahid, yaxşı məhsul 89,926 vahid, çıxdaş 963 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 33,
+        "record_id": "QC-20261113-01B",
+        "evidence_text": "LOT-20261113-A1 lotunun B növbəsində 15/240 nümunə qüsurlu çıxdı; 600 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 33,
+        "record_id": "QC-20261113-01A",
+        "evidence_text": "QC-20261113-01A protokolunda LOT-20261113-A1 partiyasından saat 10:30-da götürülən 240 vahidin 2 vahidində qüsur tapılıb. Nəticə 0.83 faizdir, sərbəst buraxılış statusu RELEASE olaraq qeyd edilib."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 33,
+        "record_id": "SO-20261113-01",
+        "evidence_text": "15550 vahidlik sifarişdən 14550 vahid göndərildi; 1000 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 33,
+        "record_id": "SO-20261113-01",
+        "evidence_text": "SO-20261113-01 sifarişi CUST-008 müştərisinə, WTR-033 məhsuluna və LOT-20261113-A1 lotuna aiddir. Tələb 15,550 vahid, göndərilən 14,550 vahid, qalan 1,000 vahid olub."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-031",
+    "question_az": "2 noyabrda sifariş gecikməsi avadanlıqdan qaynaqlanırdı?",
+    "date": "2026-11-02",
+    "source_departments": [
+      "sales",
+      "production"
+    ],
+    "expected_note": "650 vahid qalıq daşıyıcı pəncərəsinin dəyişməsi ilə bağlıdır, texniki dayanma səbəbi göstərilmir.",
+    "example_evidence": [
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 22,
+        "record_id": "SO-20261102-01",
+        "evidence_text": "17250 vahidlik sifarişdən 16600 vahid göndərildi; 650 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 22,
+        "record_id": "SO-20261102-01",
+        "evidence_text": "SO-20261102-01 sifarişi CUST-010 müştərisinə, WTR-033 məhsuluna və LOT-20261102-A1 lotuna aiddir. Tələb 17,250 vahid, göndərilən 16,600 vahid, qalan 650 vahid olub."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 22,
+        "record_id": "PR-20261102-01",
+        "evidence_text": "BL-01 xəttinin fakt istehsalı 95,674 ədəd, yaxşı məhsulu 94,338 ədəd oldu; plansız fasilə 0 dəqiqədir."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 22,
+        "record_id": "PR-20261102-02",
+        "evidence_text": "BL-02 xəttinin fakt istehsalı 84,050 ədəd, yaxşı məhsulu 82,672 ədəd oldu; plansız fasilə 0 dəqiqədir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-032",
+    "question_az": "4 noyabr 400 vahid niyə göndərilmədi?",
+    "date": "2026-11-04",
+    "source_departments": [
+      "sales",
+      "warehouse"
+    ],
+    "expected_note": "Yükləmə rampasında növbə sıxlığı və 400 vahid ertələnmə qeyd edilib.",
+    "example_evidence": [
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 24,
+        "record_id": "SO-20261104-03",
+        "evidence_text": "21350 vahidlik sifarişdən 20950 vahid göndərildi; 400 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 24,
+        "record_id": "SO-20261104-03",
+        "evidence_text": "SO-20261104-03 sifarişi CUST-013 müştərisinə, WTR-100 məhsuluna və LOT-20261104-A3 lotuna aiddir. Tələb 21,350 vahid, göndərilən 20,950 vahid, qalan 400 vahid olub."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 24,
+        "record_id": "RCV-WO-20261103-01",
+        "evidence_text": "BEARING-02 kodlu hissə üzrə hərəkət PO-20261104-BEARING-02 istinadı ilə bağlandı; hərəkətdən sonrakı qalıq 5 ədəd oldu."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 24,
+        "record_id": "FG-20261104-01",
+        "evidence_text": "WTR-033 üzrə LOT-20261104-A1 partiyasının yaxşı məhsul girişi 91,627 vahiddir. 65,971 vahid əvvəlcədən ayrılıb, 0 vahid QC nəzarətində saxlanıb, nəticədə sərbəst qalıq 25,656 vahid hesablanıb."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-033",
+    "question_az": "21 noyabr 30 dəqiqəlik BL-02 fasiləsi qəzadırmı?",
+    "date": "2026-11-21",
+    "source_departments": [
+      "maintenance",
+      "production"
+    ],
+    "expected_note": "Planlı qablaşdırma tuneli yumasıdır, plansız kimi təsnif edilməməlidir.",
+    "example_evidence": [
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 41,
+        "record_id": "WO-20261121-01",
+        "evidence_text": "Şikayət: Sanitariya qrupu servis pəncərəsini başlatdı. Diaqnostika: Planlı qablaşdırma tunelinin yuyulması."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 41,
+        "record_id": "WO-20261121-01",
+        "evidence_text": "Planlı yuma protokolu bağlandı, yenidən işə salma təsdiqləndi. Hissə: NONE, 0 ədəd. İzləmə: Planlı vaxtı plansız fasilədən ayırmaq."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 41,
+        "record_id": "DT-20261121-01",
+        "evidence_text": "BL-02 xəttində 12:00-12:30 aralığında 30 dəqiqəlik planlı fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 41,
+        "record_id": "PR-20261121-02",
+        "evidence_text": "BL-02 üzrə LOT-20261121-A2 lotunda günün fakt istehsalı 80,620 vahid, yaxşı məhsul 79,636 vahid, çıxdaş 984 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-034",
+    "question_az": "25 noyabr BL-02 pnevmatik problemi keyfiyyət və çatdırılmada necə əks olundu?",
+    "date": "2026-11-25",
+    "source_departments": [
+      "maintenance",
+      "quality",
+      "warehouse",
+      "sales"
+    ],
+    "expected_note": "58 dəq dayanma, 750 HOLD, 1200 sifariş qalığı; texniki səbəb və biznes əlaqəsi fərqli sübut səviyyələridir.",
+    "example_evidence": [
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 45,
+        "record_id": "WO-20261125-01",
+        "evidence_text": "Şikayət: Pnevmatik sistemdə təzyiq normadan aşağı düşdü. Diaqnostika: Pnevmatik qapaq mexanizminin təzyiq tənzimləyicisinin ilişməsi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 45,
+        "record_id": "WO-20261125-01",
+        "evidence_text": "Tənzimləyici dəyişdirildi, təzyiq normaya qaytarıldı. Hissə: AIR-FILTER, 1 ədəd. İzləmə: B növbəsində təzyiq trendini izləmək."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 45,
+        "record_id": "QC-20261125-02B",
+        "evidence_text": "LOT-20261125-A2 lotunun B növbəsində 18/240 nümunə qüsurlu çıxdı; 750 vahid HOLD statusuna alındı."
+      },
+      {
+        "source_file": "03_Quality_Lab_And_Disposition.pdf",
+        "page_number": 45,
+        "record_id": "QC-20261125-02A",
+        "evidence_text": "QC-20261125-02A protokolunda LOT-20261125-A2 partiyasından saat 10:30-da götürülən 240 vahidin 3 vahidində qüsur tapılıb. Nəticə 1.25 faizdir, sərbəst buraxılış statusu RELEASE olaraq qeyd edilib."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 45,
+        "record_id": "FG-20261125-02",
+        "evidence_text": "LEM-050 məhsulu üzrə 750 vahid HOLD, 55,966 vahid rezervasiya və 21,014 vahid sərbəst qalıq qeydə alındı."
+      },
+      {
+        "source_file": "05_Warehouse_Stock_And_Reservations.pdf",
+        "page_number": 45,
+        "record_id": "SP-WO-20261125-01",
+        "evidence_text": "AIR-FILTER kodlu hissə üzrə hərəkət WO-20261125-01 istinadı ilə bağlandı; hərəkətdən sonrakı qalıq 3 ədəd oldu."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 45,
+        "record_id": "SO-20261125-02",
+        "evidence_text": "15900 vahidlik sifarişdən 14700 vahid göndərildi; 1200 vahid açıq qaldı. Status: partial_dispatch."
+      },
+      {
+        "source_file": "06_Sales_Dispatch_And_Orders.pdf",
+        "page_number": 45,
+        "record_id": "SO-20261125-02",
+        "evidence_text": "SO-20261125-02 sifarişi CUST-001 müştərisinə, LEM-050 məhsuluna və LOT-20261125-A2 lotuna aiddir. Tələb 15,900 vahid, göndərilən 14,700 vahid, qalan 1,200 vahid olub."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-035",
+    "question_az": "24 noyabr BL-01 niyə 36 dəqiqə dayandı?",
+    "date": "2026-11-24",
+    "source_departments": [
+      "maintenance",
+      "shift",
+      "production"
+    ],
+    "expected_note": "Kompressor mühafizə rele kontaktının zəifləməsi texniki aktda təsdiqlənir.",
+    "example_evidence": [
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 44,
+        "record_id": "WO-20261124-01",
+        "evidence_text": "Şikayət: Kompressorda xəbərdarlıq lampası yandı. Diaqnostika: Kompressor mühafizə rele kontaktının zəifləməsi."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 44,
+        "record_id": "WO-20261124-01",
+        "evidence_text": "Rele kontaktı yenidən oturduldu və sınaqdan keçirildi. Hissə: NONE, 0 ədəd. İzləmə: Elektrik paneli üçün təkrar diaqnostika."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 44,
+        "record_id": "SH-20261124-01B",
+        "evidence_text": "BL-01, növbə B (14:00-22:00): Qablaşdırma materialının partiya kodu anbar qeydi ilə tutuşdurulub."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 44,
+        "record_id": "SH-20261124-01A",
+        "evidence_text": "BL-01, növbə A (06:00-14:00): Növbə ərzində sensor göstəricilərinə vizual nəzarət aparılıb. Saat 13:44-da kompressorda xəbərdarlıq lampası yandı; DT-20261124-01 üzrə xətt 36 dəqiqə fasilə verdi. Bu, operatorun ilkin müşahidəsidir."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 44,
+        "record_id": "DT-20261124-01",
+        "evidence_text": "BL-01 xəttində 13:44-14:20 aralığında 36 dəqiqəlik plansız fasilə qeydə alındı."
+      },
+      {
+        "source_file": "01_Production_Shift_and_Downtime.pdf",
+        "page_number": 44,
+        "record_id": "PR-20261124-01",
+        "evidence_text": "BL-01 üzrə LOT-20261124-A1 lotunda günün fakt istehsalı 89,443 vahid, yaxşı məhsul 88,280 vahid, çıxdaş 1,163 vahiddir. Bu rəqəmlər məhsulun laboratoriya buraxılış statusunu özlüyündə təsdiq etmir."
+      }
+    ]
+  },
+  {
+    "case_id": "Q-036",
+    "question_az": "19 noyabr BL-03 elektrik probleminin təsdiqi haradadır?",
+    "date": "2026-11-19",
+    "source_departments": [
+      "shift",
+      "maintenance"
+    ],
+    "expected_note": "PLC-də sensor qidalanma xətası müşahidə, kontakt itkisi isə WO diaqnostikasıdır.",
+    "example_evidence": [
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 39,
+        "record_id": "SH-20261119-03B",
+        "evidence_text": "BL-03, növbə B (14:00-22:00): Planlı baxış protokolunda açıq kritik məsələ qalmayıb. Saat 18:05-da plc-də sensor qidalanma xətası göründü; DT-20261119-01 üzrə xətt 33 dəqiqə fasilə verdi. Bu, operatorun ilkin müşahidəsidir."
+      },
+      {
+        "source_file": "04_Operator_Shift_Handover.pdf",
+        "page_number": 39,
+        "record_id": "SH-20261119-03A",
+        "evidence_text": "BL-03, növbə A (06:00-14:00): Qablaşdırma materialının partiya kodu anbar qeydi ilə tutuşdurulub."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 39,
+        "record_id": "WO-20261119-01",
+        "evidence_text": "Şikayət: PLC-də sensor qidalanma xətası göründü. Diaqnostika: Sensor qidalanma blokunun kontaktında qısamüddətli itki."
+      },
+      {
+        "source_file": "02_Maintenance_Repair_And_PM_Orders.pdf",
+        "page_number": 39,
+        "record_id": "WO-20261119-01",
+        "evidence_text": "Kontakt sıxıldı, gərginlik testi tamamlandı. Hissə: NONE, 0 ədəd. İzləmə: Gərginlik dalğalanmasını yaddaşa yazmaq."
+      }
+    ]
+  }
+]

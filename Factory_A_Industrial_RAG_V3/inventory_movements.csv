@@ -1,0 +1,169 @@
+﻿movement_id,date,item_code,item_group,movement_type,qty_in,qty_out,qty_hold,balance_after,unit,reference_id,note
+FG-20261012-01,2026-10-12,WTR-033,finished_goods,daily_available_snapshot,96240,69293,0,26947,bottle,LOT-20261012-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261012-02,2026-10-12,LEM-050,finished_goods,daily_available_snapshot,84442,60798,0,23644,bottle,LOT-20261012-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261012-03,2026-10-12,WTR-100,finished_goods,daily_available_snapshot,68585,49381,0,19204,bottle,LOT-20261012-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261013-01,2026-10-13,WTR-033,finished_goods,daily_available_snapshot,90713,65313,0,25400,bottle,LOT-20261013-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261013-02,2026-10-13,LEM-050,finished_goods,daily_available_snapshot,79979,57585,0,22394,bottle,LOT-20261013-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261013-03,2026-10-13,WTR-100,finished_goods,daily_available_snapshot,69907,50333,0,19574,bottle,LOT-20261013-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261014-01,2026-10-14,WTR-033,finished_goods,daily_available_snapshot,91469,65858,0,25611,bottle,LOT-20261014-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261014-02,2026-10-14,LEM-050,finished_goods,daily_available_snapshot,83550,60156,0,23394,bottle,LOT-20261014-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261014-03,2026-10-14,WTR-100,finished_goods,daily_available_snapshot,69482,50027,0,19455,bottle,LOT-20261014-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261015-01,2026-10-15,WTR-033,finished_goods,daily_available_snapshot,92335,66481,0,25854,bottle,LOT-20261015-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261015-02,2026-10-15,LEM-050,finished_goods,daily_available_snapshot,83904,60411,0,23493,bottle,LOT-20261015-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261015-03,2026-10-15,WTR-100,finished_goods,daily_available_snapshot,68608,49398,0,19210,bottle,LOT-20261015-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261016-01,2026-10-16,WTR-033,finished_goods,daily_available_snapshot,94356,67936,0,26420,bottle,LOT-20261016-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261016-02,2026-10-16,LEM-050,finished_goods,daily_available_snapshot,76556,55120,480,20956,bottle,LOT-20261016-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261016-03,2026-10-16,WTR-100,finished_goods,daily_available_snapshot,67906,48892,0,19014,bottle,LOT-20261016-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261017-01,2026-10-17,WTR-033,finished_goods,daily_available_snapshot,97415,70139,0,27276,bottle,LOT-20261017-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261017-02,2026-10-17,LEM-050,finished_goods,daily_available_snapshot,84688,60975,0,23713,bottle,LOT-20261017-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261017-03,2026-10-17,WTR-100,finished_goods,daily_available_snapshot,70123,50489,0,19634,bottle,LOT-20261017-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261018-01,2026-10-18,WTR-033,finished_goods,daily_available_snapshot,94329,67917,0,26412,bottle,LOT-20261018-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261018-02,2026-10-18,LEM-050,finished_goods,daily_available_snapshot,82929,59709,0,23220,bottle,LOT-20261018-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261018-03,2026-10-18,WTR-100,finished_goods,daily_available_snapshot,64743,46615,0,18128,bottle,LOT-20261018-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261019-01,2026-10-19,WTR-033,finished_goods,daily_available_snapshot,86093,61987,600,23506,bottle,LOT-20261019-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261019-02,2026-10-19,LEM-050,finished_goods,daily_available_snapshot,81362,58581,0,22781,bottle,LOT-20261019-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261019-03,2026-10-19,WTR-100,finished_goods,daily_available_snapshot,68691,49458,0,19233,bottle,LOT-20261019-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261020-01,2026-10-20,WTR-033,finished_goods,daily_available_snapshot,95510,68767,0,26743,bottle,LOT-20261020-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261020-02,2026-10-20,LEM-050,finished_goods,daily_available_snapshot,82321,59271,0,23050,bottle,LOT-20261020-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261020-03,2026-10-20,WTR-100,finished_goods,daily_available_snapshot,67230,48406,0,18824,bottle,LOT-20261020-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261021-01,2026-10-21,WTR-033,finished_goods,daily_available_snapshot,93362,67221,0,26141,bottle,LOT-20261021-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261021-02,2026-10-21,LEM-050,finished_goods,daily_available_snapshot,81603,58754,0,22849,bottle,LOT-20261021-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261021-03,2026-10-21,WTR-100,finished_goods,daily_available_snapshot,67759,48786,0,18973,bottle,LOT-20261021-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261022-01,2026-10-22,WTR-033,finished_goods,daily_available_snapshot,94952,68365,0,26587,bottle,LOT-20261022-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261022-02,2026-10-22,LEM-050,finished_goods,daily_available_snapshot,78064,56206,0,21858,bottle,LOT-20261022-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261022-03,2026-10-22,WTR-100,finished_goods,daily_available_snapshot,67473,48581,0,18892,bottle,LOT-20261022-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261023-01,2026-10-23,WTR-033,finished_goods,daily_available_snapshot,95129,68493,0,26636,bottle,LOT-20261023-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261023-02,2026-10-23,LEM-050,finished_goods,daily_available_snapshot,83555,60160,0,23395,bottle,LOT-20261023-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261023-03,2026-10-23,WTR-100,finished_goods,daily_available_snapshot,66312,47745,0,18567,bottle,LOT-20261023-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261024-01,2026-10-24,WTR-033,finished_goods,daily_available_snapshot,92775,66798,0,25977,bottle,LOT-20261024-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261024-02,2026-10-24,LEM-050,finished_goods,daily_available_snapshot,77471,55779,0,21692,bottle,LOT-20261024-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261024-03,2026-10-24,WTR-100,finished_goods,daily_available_snapshot,68434,49272,0,19162,bottle,LOT-20261024-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261025-01,2026-10-25,WTR-033,finished_goods,daily_available_snapshot,94897,68326,0,26571,bottle,LOT-20261025-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261025-02,2026-10-25,LEM-050,finished_goods,daily_available_snapshot,82173,59165,0,23008,bottle,LOT-20261025-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261025-03,2026-10-25,WTR-100,finished_goods,daily_available_snapshot,67624,48689,0,18935,bottle,LOT-20261025-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261026-01,2026-10-26,WTR-033,finished_goods,daily_available_snapshot,93882,67595,0,26287,bottle,LOT-20261026-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261026-02,2026-10-26,LEM-050,finished_goods,daily_available_snapshot,83648,60227,0,23421,bottle,LOT-20261026-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261026-03,2026-10-26,WTR-100,finished_goods,daily_available_snapshot,67131,48334,0,18797,bottle,LOT-20261026-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261027-01,2026-10-27,WTR-033,finished_goods,daily_available_snapshot,93025,66978,0,26047,bottle,LOT-20261027-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261027-02,2026-10-27,LEM-050,finished_goods,daily_available_snapshot,84897,61126,0,23771,bottle,LOT-20261027-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261027-03,2026-10-27,WTR-100,finished_goods,daily_available_snapshot,65161,46916,0,18245,bottle,LOT-20261027-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261028-01,2026-10-28,WTR-033,finished_goods,daily_available_snapshot,93694,67460,360,25874,bottle,LOT-20261028-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261028-02,2026-10-28,LEM-050,finished_goods,daily_available_snapshot,81356,58576,0,22780,bottle,LOT-20261028-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261028-03,2026-10-28,WTR-100,finished_goods,daily_available_snapshot,68051,48997,0,19054,bottle,LOT-20261028-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261029-01,2026-10-29,WTR-033,finished_goods,daily_available_snapshot,93156,67072,0,26084,bottle,LOT-20261029-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261029-02,2026-10-29,LEM-050,finished_goods,daily_available_snapshot,81877,58951,0,22926,bottle,LOT-20261029-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261029-03,2026-10-29,WTR-100,finished_goods,daily_available_snapshot,68729,49485,0,19244,bottle,LOT-20261029-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261030-01,2026-10-30,WTR-033,finished_goods,daily_available_snapshot,96383,69396,0,26987,bottle,LOT-20261030-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261030-02,2026-10-30,LEM-050,finished_goods,daily_available_snapshot,85482,61547,0,23935,bottle,LOT-20261030-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261030-03,2026-10-30,WTR-100,finished_goods,daily_available_snapshot,67702,48745,0,18957,bottle,LOT-20261030-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261031-01,2026-10-31,WTR-033,finished_goods,daily_available_snapshot,92484,66588,0,25896,bottle,LOT-20261031-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261031-02,2026-10-31,LEM-050,finished_goods,daily_available_snapshot,83437,60075,0,23362,bottle,LOT-20261031-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261031-03,2026-10-31,WTR-100,finished_goods,daily_available_snapshot,64547,46474,0,18073,bottle,LOT-20261031-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261101-01,2026-11-01,WTR-033,finished_goods,daily_available_snapshot,97091,69906,0,27185,bottle,LOT-20261101-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261101-02,2026-11-01,LEM-050,finished_goods,daily_available_snapshot,79512,57249,0,22263,bottle,LOT-20261101-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261101-03,2026-11-01,WTR-100,finished_goods,daily_available_snapshot,68772,49516,0,19256,bottle,LOT-20261101-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261102-01,2026-11-02,WTR-033,finished_goods,daily_available_snapshot,94338,67923,0,26415,bottle,LOT-20261102-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261102-02,2026-11-02,LEM-050,finished_goods,daily_available_snapshot,82672,59524,0,23148,bottle,LOT-20261102-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261102-03,2026-11-02,WTR-100,finished_goods,daily_available_snapshot,66955,48208,0,18747,bottle,LOT-20261102-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261103-01,2026-11-03,WTR-033,finished_goods,daily_available_snapshot,91506,65884,0,25622,bottle,LOT-20261103-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261103-02,2026-11-03,LEM-050,finished_goods,daily_available_snapshot,80469,57938,0,22531,bottle,LOT-20261103-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261103-03,2026-11-03,WTR-100,finished_goods,daily_available_snapshot,65123,46889,0,18234,bottle,LOT-20261103-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261104-01,2026-11-04,WTR-033,finished_goods,daily_available_snapshot,91627,65971,0,25656,bottle,LOT-20261104-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261104-02,2026-11-04,LEM-050,finished_goods,daily_available_snapshot,83463,60093,0,23370,bottle,LOT-20261104-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261104-03,2026-11-04,WTR-100,finished_goods,daily_available_snapshot,67998,48959,0,19039,bottle,LOT-20261104-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261105-01,2026-11-05,WTR-033,finished_goods,daily_available_snapshot,95933,69072,0,26861,bottle,LOT-20261105-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261105-02,2026-11-05,LEM-050,finished_goods,daily_available_snapshot,74736,53810,0,20926,bottle,LOT-20261105-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261105-03,2026-11-05,WTR-100,finished_goods,daily_available_snapshot,66686,48014,0,18672,bottle,LOT-20261105-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261106-01,2026-11-06,WTR-033,finished_goods,daily_available_snapshot,95198,68543,0,26655,bottle,LOT-20261106-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261106-02,2026-11-06,LEM-050,finished_goods,daily_available_snapshot,84261,60668,0,23593,bottle,LOT-20261106-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261106-03,2026-11-06,WTR-100,finished_goods,daily_available_snapshot,66111,47600,0,18511,bottle,LOT-20261106-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261107-01,2026-11-07,WTR-033,finished_goods,daily_available_snapshot,96149,69227,0,26922,bottle,LOT-20261107-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261107-02,2026-11-07,LEM-050,finished_goods,daily_available_snapshot,83738,60291,0,23447,bottle,LOT-20261107-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261107-03,2026-11-07,WTR-100,finished_goods,daily_available_snapshot,65803,47378,420,18005,bottle,LOT-20261107-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261108-01,2026-11-08,WTR-033,finished_goods,daily_available_snapshot,93033,66984,0,26049,bottle,LOT-20261108-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261108-02,2026-11-08,LEM-050,finished_goods,daily_available_snapshot,78409,56454,0,21955,bottle,LOT-20261108-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261108-03,2026-11-08,WTR-100,finished_goods,daily_available_snapshot,66469,47858,0,18611,bottle,LOT-20261108-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261109-01,2026-11-09,WTR-033,finished_goods,daily_available_snapshot,97102,69913,0,27189,bottle,LOT-20261109-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261109-02,2026-11-09,LEM-050,finished_goods,daily_available_snapshot,83746,60297,0,23449,bottle,LOT-20261109-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261109-03,2026-11-09,WTR-100,finished_goods,daily_available_snapshot,68160,49075,0,19085,bottle,LOT-20261109-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261110-01,2026-11-10,WTR-033,finished_goods,daily_available_snapshot,93955,67648,0,26307,bottle,LOT-20261110-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261110-02,2026-11-10,LEM-050,finished_goods,daily_available_snapshot,83391,60042,0,23349,bottle,LOT-20261110-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261110-03,2026-11-10,WTR-100,finished_goods,daily_available_snapshot,67919,48902,0,19017,bottle,LOT-20261110-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261111-01,2026-11-11,WTR-033,finished_goods,daily_available_snapshot,90530,65182,0,25348,bottle,LOT-20261111-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261111-02,2026-11-11,LEM-050,finished_goods,daily_available_snapshot,81125,58410,0,22715,bottle,LOT-20261111-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261111-03,2026-11-11,WTR-100,finished_goods,daily_available_snapshot,64961,46772,0,18189,bottle,LOT-20261111-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261112-01,2026-11-12,WTR-033,finished_goods,daily_available_snapshot,96865,69743,0,27122,bottle,LOT-20261112-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261112-02,2026-11-12,LEM-050,finished_goods,daily_available_snapshot,85192,61338,0,23854,bottle,LOT-20261112-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261112-03,2026-11-12,WTR-100,finished_goods,daily_available_snapshot,67332,48479,0,18853,bottle,LOT-20261112-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261113-01,2026-11-13,WTR-033,finished_goods,daily_available_snapshot,89926,64747,600,24579,bottle,LOT-20261113-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261113-02,2026-11-13,LEM-050,finished_goods,daily_available_snapshot,80072,57652,0,22420,bottle,LOT-20261113-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261113-03,2026-11-13,WTR-100,finished_goods,daily_available_snapshot,69285,49885,0,19400,bottle,LOT-20261113-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261114-01,2026-11-14,WTR-033,finished_goods,daily_available_snapshot,92668,66721,0,25947,bottle,LOT-20261114-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261114-02,2026-11-14,LEM-050,finished_goods,daily_available_snapshot,81263,58509,0,22754,bottle,LOT-20261114-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261114-03,2026-11-14,WTR-100,finished_goods,daily_available_snapshot,68986,49670,0,19316,bottle,LOT-20261114-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261115-01,2026-11-15,WTR-033,finished_goods,daily_available_snapshot,96192,69258,0,26934,bottle,LOT-20261115-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261115-02,2026-11-15,LEM-050,finished_goods,daily_available_snapshot,85204,61347,0,23857,bottle,LOT-20261115-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261115-03,2026-11-15,WTR-100,finished_goods,daily_available_snapshot,64889,46720,0,18169,bottle,LOT-20261115-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261116-01,2026-11-16,WTR-033,finished_goods,daily_available_snapshot,93717,67476,0,26241,bottle,LOT-20261116-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261116-02,2026-11-16,LEM-050,finished_goods,daily_available_snapshot,77959,56130,0,21829,bottle,LOT-20261116-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261116-03,2026-11-16,WTR-100,finished_goods,daily_available_snapshot,66578,47936,0,18642,bottle,LOT-20261116-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261117-01,2026-11-17,WTR-033,finished_goods,daily_available_snapshot,93315,67187,0,26128,bottle,LOT-20261117-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261117-02,2026-11-17,LEM-050,finished_goods,daily_available_snapshot,78688,56655,0,22033,bottle,LOT-20261117-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261117-03,2026-11-17,WTR-100,finished_goods,daily_available_snapshot,65604,47235,0,18369,bottle,LOT-20261117-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261118-01,2026-11-18,WTR-033,finished_goods,daily_available_snapshot,83250,59940,0,23310,bottle,LOT-20261118-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261118-02,2026-11-18,LEM-050,finished_goods,daily_available_snapshot,81967,59016,0,22951,bottle,LOT-20261118-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261118-03,2026-11-18,WTR-100,finished_goods,daily_available_snapshot,68727,49483,0,19244,bottle,LOT-20261118-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261119-01,2026-11-19,WTR-033,finished_goods,daily_available_snapshot,95478,68744,0,26734,bottle,LOT-20261119-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261119-02,2026-11-19,LEM-050,finished_goods,daily_available_snapshot,85414,61498,0,23916,bottle,LOT-20261119-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261119-03,2026-11-19,WTR-100,finished_goods,daily_available_snapshot,66954,48207,0,18747,bottle,LOT-20261119-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261120-01,2026-11-20,WTR-033,finished_goods,daily_available_snapshot,92733,66768,0,25965,bottle,LOT-20261120-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261120-02,2026-11-20,LEM-050,finished_goods,daily_available_snapshot,80371,57867,0,22504,bottle,LOT-20261120-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261120-03,2026-11-20,WTR-100,finished_goods,daily_available_snapshot,69359,49938,0,19421,bottle,LOT-20261120-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261121-01,2026-11-21,WTR-033,finished_goods,daily_available_snapshot,96149,69227,0,26922,bottle,LOT-20261121-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261121-02,2026-11-21,LEM-050,finished_goods,daily_available_snapshot,79636,57338,0,22298,bottle,LOT-20261121-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261121-03,2026-11-21,WTR-100,finished_goods,daily_available_snapshot,66169,47642,0,18527,bottle,LOT-20261121-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261122-01,2026-11-22,WTR-033,finished_goods,daily_available_snapshot,92948,66923,0,26025,bottle,LOT-20261122-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261122-02,2026-11-22,LEM-050,finished_goods,daily_available_snapshot,84900,61128,0,23772,bottle,LOT-20261122-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261122-03,2026-11-22,WTR-100,finished_goods,daily_available_snapshot,65615,47243,0,18372,bottle,LOT-20261122-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261123-01,2026-11-23,WTR-033,finished_goods,daily_available_snapshot,94916,68340,0,26576,bottle,LOT-20261123-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261123-02,2026-11-23,LEM-050,finished_goods,daily_available_snapshot,80308,57822,0,22486,bottle,LOT-20261123-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261123-03,2026-11-23,WTR-100,finished_goods,daily_available_snapshot,63097,45430,480,17187,bottle,LOT-20261123-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261124-01,2026-11-24,WTR-033,finished_goods,daily_available_snapshot,88280,63562,0,24718,bottle,LOT-20261124-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261124-02,2026-11-24,LEM-050,finished_goods,daily_available_snapshot,84844,61088,0,23756,bottle,LOT-20261124-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261124-03,2026-11-24,WTR-100,finished_goods,daily_available_snapshot,69384,49956,0,19428,bottle,LOT-20261124-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261125-01,2026-11-25,WTR-033,finished_goods,daily_available_snapshot,94811,68264,0,26547,bottle,LOT-20261125-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261125-02,2026-11-25,LEM-050,finished_goods,daily_available_snapshot,77730,55966,750,21014,bottle,LOT-20261125-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261125-03,2026-11-25,WTR-100,finished_goods,daily_available_snapshot,67164,48358,0,18806,bottle,LOT-20261125-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261126-01,2026-11-26,WTR-033,finished_goods,daily_available_snapshot,91997,66238,0,25759,bottle,LOT-20261126-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261126-02,2026-11-26,LEM-050,finished_goods,daily_available_snapshot,81296,58533,0,22763,bottle,LOT-20261126-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261126-03,2026-11-26,WTR-100,finished_goods,daily_available_snapshot,66708,48030,0,18678,bottle,LOT-20261126-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261127-01,2026-11-27,WTR-033,finished_goods,daily_available_snapshot,94697,68182,0,26515,bottle,LOT-20261127-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261127-02,2026-11-27,LEM-050,finished_goods,daily_available_snapshot,82270,59234,0,23036,bottle,LOT-20261127-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261127-03,2026-11-27,WTR-100,finished_goods,daily_available_snapshot,65451,47125,0,18326,bottle,LOT-20261127-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261128-01,2026-11-28,WTR-033,finished_goods,daily_available_snapshot,93484,67308,0,26176,bottle,LOT-20261128-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261128-02,2026-11-28,LEM-050,finished_goods,daily_available_snapshot,80785,58165,0,22620,bottle,LOT-20261128-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261128-03,2026-11-28,WTR-100,finished_goods,daily_available_snapshot,67051,48277,0,18774,bottle,LOT-20261128-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261129-01,2026-11-29,WTR-033,finished_goods,daily_available_snapshot,94584,68100,0,26484,bottle,LOT-20261129-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261129-02,2026-11-29,LEM-050,finished_goods,daily_available_snapshot,77069,61169,900,15000,bottle,LOT-20261129-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261129-03,2026-11-29,WTR-100,finished_goods,daily_available_snapshot,68200,49104,0,19096,bottle,LOT-20261129-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261130-01,2026-11-30,WTR-033,finished_goods,daily_available_snapshot,91433,65832,0,25601,bottle,LOT-20261130-A1,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261130-02,2026-11-30,LEM-050,finished_goods,daily_available_snapshot,84059,60522,0,23537,bottle,LOT-20261130-A2,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+FG-20261130-03,2026-11-30,WTR-100,finished_goods,daily_available_snapshot,69559,50082,0,19477,bottle,LOT-20261130-A3,Təxmini sərbəst məhsul qalığı; ayırmalar günün satış planına əsaslanıb
+SP-WO-20261015-01,2026-10-15,SENSOR-LV,spare_parts,maintenance_issue,0,1,0,5,piece,WO-20261015-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261016-01,2026-10-16,BELT-L2,spare_parts,maintenance_issue,0,1,0,6,piece,WO-20261016-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261019-01,2026-10-19,CAP-SPRING,spare_parts,maintenance_issue,0,1,0,4,piece,WO-20261019-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261021-01,2026-10-21,SEAL-KIT,spare_parts,maintenance_issue,0,1,0,2,piece,WO-20261021-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261022-01,2026-10-22,BELT-L2,spare_parts,maintenance_issue,0,1,0,5,piece,WO-20261022-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261027-01,2026-10-27,BEARING-02,spare_parts,maintenance_issue,0,1,0,3,piece,WO-20261027-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261031-01,2026-10-31,BEARING-02,spare_parts,maintenance_issue,0,1,0,2,piece,WO-20261031-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261103-01,2026-11-03,BEARING-02,spare_parts,maintenance_issue,0,1,0,1,piece,WO-20261103-01,Minimumdan aşağı
+RCV-WO-20261103-01,2026-11-04,BEARING-02,spare_parts,supplier_receipt,4,0,0,5,piece,PO-20261104-BEARING-02,Sifariş edilmiş ehtiyatın daxil olması
+SP-WO-20261106-01,2026-11-06,CAP-SPRING,spare_parts,maintenance_issue,0,1,0,3,piece,WO-20261106-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261115-01,2026-11-15,SENSOR-LV,spare_parts,maintenance_issue,0,1,0,4,piece,WO-20261115-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261116-01,2026-11-16,AIR-FILTER,spare_parts,maintenance_issue,0,1,0,5,piece,WO-20261116-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261117-01,2026-11-17,AIR-FILTER,spare_parts,maintenance_issue,0,1,0,4,piece,WO-20261117-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261118-01,2026-11-18,SEAL-KIT,spare_parts,maintenance_issue,0,1,0,1,piece,WO-20261118-01,Minimumdan aşağı
+RCV-WO-20261118-01,2026-11-19,SEAL-KIT,spare_parts,supplier_receipt,4,0,0,5,piece,PO-20261119-SEAL-KIT,Sifariş edilmiş ehtiyatın daxil olması
+SP-WO-20261123-01,2026-11-23,SENSOR-LV,spare_parts,maintenance_issue,0,1,0,3,piece,WO-20261123-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261125-01,2026-11-25,AIR-FILTER,spare_parts,maintenance_issue,0,1,0,3,piece,WO-20261125-01,Minimum ehtiyat səviyyəsində / yuxarı
+SP-WO-20261129-01,2026-11-29,FAN-24V,spare_parts,maintenance_issue,0,1,0,2,piece,WO-20261129-01,Minimumdan aşağı

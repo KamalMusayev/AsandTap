@@ -1,0 +1,23 @@
+# Stage 1 dependencies (parsing foundation only; no embedding/OCR/vision libs)
+pymupdf>=1.24
+pydantic>=2.6
+pydantic-settings>=2.2
+python-dotenv>=1.0
+pytest>=8.0
+
+# Stage 3: dense + lexical retrieval
+numpy>=1.26
+torch>=2.2
+sentence-transformers>=3.0
+rank-bm25>=0.2.2
+
+# Stage 4: LLM client, API, corporate-proxy-friendly TLS
+openai>=1.40
+fastapi>=0.110
+uvicorn>=0.27
+httpx>=0.27
+truststore>=0.9
+
+# Stage 6: password hashing + PDF reports
+argon2-cffi>=23.1
+reportlab>=4.0

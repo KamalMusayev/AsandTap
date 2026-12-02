@@ -1,0 +1,75 @@
+{
+  "pipeline_version": "2.0.0",
+  "pymupdf": "2.2",
+  "params": {
+    "max_tokens": 450,
+    "chars_per_token": 3.5,
+    "paragraph_gap_factor": 1.5
+  },
+  "inputs": {
+    "01_Production_Shift_and_Downtime.pdf": {
+      "sha256": "4f4b84c43f0532966e1fc2863eff1f27dd4886af9cdca728bd89d0d8d5f788d8",
+      "bytes": 199734
+    },
+    "02_Maintenance_Repair_And_PM_Orders.pdf": {
+      "sha256": "f41a2e1f3a18e776d17b7a406099285b741888e20e03bcce515598fd8d2a40e9",
+      "bytes": 208872
+    },
+    "03_Quality_Lab_And_Disposition.pdf": {
+      "sha256": "049246827c29c74c4f0bd281e7421ba0819ed9b734011aaad5ab3f2b1c2f0bd4",
+      "bytes": 198243
+    },
+    "04_Operator_Shift_Handover.pdf": {
+      "sha256": "e22dd230800942fea69995f311c191f0adb3da0d011bebee120a884e3738a394",
+      "bytes": 191472
+    },
+    "05_Warehouse_Stock_And_Reservations.pdf": {
+      "sha256": "86976c0f1798d7978ef0246fb3e97e2a2d4c25ddb1133fcf6584a9ae44b92b86",
+      "bytes": 199409
+    },
+    "06_Sales_Dispatch_And_Orders.pdf": {
+      "sha256": "d93d5f5a2a73095a8122372f98d55518cab3b6334a70ee39852e9a83f818b8fc",
+      "bytes": 200791
+    },
+    "07_HSE_Permits_And_Safety.pdf": {
+      "sha256": "88904a2298af54fe8350e31c117573992cbc7f985b0703bcd680141f4e6d1568",
+      "bytes": 198844
+    },
+    "08_Management_Daily_Decision_Briefs.pdf": {
+      "sha256": "d9a2caa15d254e67037c481ae4b1670d31d8f10a284633648d4344d10ae08238",
+      "bytes": 202673
+    },
+    "source_spans.jsonl": {
+      "sha256": "df3d953e6b417ea2f0acbcca55ddf897bac9136a31773908db67a881a35afcdd",
+      "bytes": 1183512
+    },
+    "document_page_index.csv": {
+      "sha256": "9956f46c7cec07927fe6173cf98364f8387e8f2c13ad1530de2fdac200065585",
+      "bytes": 57408
+    }
+  },
+  "created_utc": "2026-12-01T13:29:59+00:00",
+  "dataset_dir": "/Users/musayevkamal/Documents/hackaton_rag1/Factory_A_Industrial_RAG_V3",
+  "outputs": {
+    "parsed_pages.jsonl": {
+      "sha256": "097a25b4e85c2c945fe1c313c72b467f6aff80d556726fb8b4a78a09e35f9e17",
+      "bytes": 595315,
+      "records": 400
+    },
+    "parsed_elements.jsonl": {
+      "sha256": "dd80c70cdb8897edbea1dcfd0fc04907a11e456dbe040d1382a0fa00416c8813",
+      "bytes": 4162380,
+      "records": 3810
+    },
+    "retrieval_chunks.jsonl": {
+      "sha256": "bdf34863442c41ad68742c3647df4e9ad51e8f3b003b86f8d603b2284ae59ebe",
+      "bytes": 5566673,
+      "records": 3514
+    },
+    "evidence_index.jsonl": {
+      "sha256": "0326949bbf32684920b794cecd6361706a081930d57afff0b30e982cb984c654",
+      "bytes": 2023227,
+      "records": 2348
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "3.0",
+  "synthetic": true,
+  "company": "Caspian Bottling Works - Fabrik A",
+  "dates": [
+    "2026-10-12",
+    "2026-11-30"
+  ],
+  "pdfs": [
+    "01_Production_Shift_and_Downtime.pdf",
+    "02_Maintenance_Repair_And_PM_Orders.pdf",
+    "03_Quality_Lab_And_Disposition.pdf",
+    "04_Operator_Shift_Handover.pdf",
+    "05_Warehouse_Stock_And_Reservations.pdf",
+    "06_Sales_Dispatch_And_Orders.pdf",
+    "07_HSE_Permits_And_Safety.pdf",
+    "08_Management_Daily_Decision_Briefs.pdf"
+  ],
+  "pages_per_pdf": 50,
+  "total_pages": 400,
+  "source_spans": 2348,
+  "source_span_format": "Exact PDF phrase with PyMuPDF highlight rectangles [x0,y0,x1,y1]",
+  "confidence_note": "Source phrases are verified; causal inference requires joining distinct sources.",
+  "roles": {
+    "production": "admin;manager;production;quality;maintenance",
+    "maintenance": "admin;manager;maintenance",
+    "quality": "admin;manager;quality",
+    "shift": "admin;manager;production;maintenance",
+    "warehouse": "admin;manager;warehouse;production",
+    "sales": "admin;manager;sales",
+    "safety": "admin;manager;hse;maintenance",
+    "management": "admin;manager"
+  },
+  "qa_count": 36,
+  "downtime_events": 38,
+  "business_case_notes": 34,
+  "longform_text": true
+}
